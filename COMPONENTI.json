@@ -1,6 +1,6 @@
 {
   "format": "CardIRC component inventory 1",
-  "version": "0.2.0-beta.2",
+  "version": "0.2.0-beta.3",
   "date": "2026-11-29",
   "application": {
     "copyright": "Paolo",
@@ -296,7 +296,7 @@
     },
     {
       "path": "build/src/main.cpp.o",
-      "sha256": "2273795e681d9b1603b231539fa4f23f64cfe418a69ea87ffbbf01f6b7af4e01"
+      "sha256": "daf6563a875c6b350bfbc7c513ae29300addf5448174cdc5a727b63d43a9557f"
     },
     {
       "path": "build/lib509/libSPI.a",
@@ -2353,12 +2353,12 @@
   ],
   "firmware": {
     "CardIRC-ADV-USB.bin": {
-      "bytes": 1324048,
-      "sha256": "21a922ae17864d401bfb5a6f4f69a1ef298dfd768b762b3d9f89946f92745c05"
+      "bytes": 1324080,
+      "sha256": "c6fcadeae95678e881b5f228ae4f3179fa7681987a8ad51ce1564f9a76929735"
     },
     "application.bin": {
-      "bytes": 1258512,
-      "sha256": "4f1976493a3487f14682cb4ea492dd54a213ae82e299b15d77dd62e92ae60013"
+      "bytes": 1258544,
+      "sha256": "7c29d31f26348f05c11d2dbac3720dec186d57c53da9eb36e45666e9ddaf3ee4"
     },
     "bootloader.bin": {
       "bytes": 14032,
@@ -2369,7 +2369,8 @@
       "sha256": "9759bbd384416a5cac09bb47d361d618b55fb6ee352ed154799b13b0b84f0f78"
     }
   },
-  "relink_verification": {
+  "relink_object_sha256": "8d3c5e450c4b46b45a36d409542bfc277a6831fcdb8fd3d24140c06c91432118",
+  "previous_beta2_relink_verification": {
     "before": {
       "application_object": "abbfd7081f6a0a0b3e29eb8aea99c3c5156e4a4e81b96a427947e8d60c36741e",
       "firmware": "d742b3b626d08b73a669187dcaf758595f68035f6a0fe966c76da6be7c578c2c"
@@ -2380,5 +2381,11 @@
     },
     "test": "modified Arduino core; same CardIRC object; restored original source; no relink test images flashed"
   },
-  "relink_object_sha256": "abbfd7081f6a0a0b3e29eb8aea99c3c5156e4a4e81b96a427947e8d60c36741e"
+  "relink_verification": {
+    "test": "new beta 3 application object linked with supplied original core and libraries",
+    "status": "PASS",
+    "application_object_sha256": "8d3c5e450c4b46b45a36d409542bfc277a6831fcdb8fd3d24140c06c91432118",
+    "relinked_firmware_sha256": "6526849ade892b44b99e407b2e0d2052cbabc449400dcda67f6fd52cfa9760e7",
+    "hardware_status": "Firmware caricato con verifica hash e senza cancellare la NVS. Avvio reale rilevato: Wi-Fi 3, IRC online 1, canali confermati 1, finestre 2. Il proprietario ha provato i tasti, inclusi Fn e una freccia, e ha confermato che il clic si sente bene. Non \u00e8 una misura acustica strumentale."
+  }
 }

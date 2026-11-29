@@ -15,6 +15,7 @@ che IRC è connesso. Per annullare o scollegarti premi **Fn+0** una sola volta.
 | Aggiornare l’elenco sul display | Fn+5: canali, utenti oppure reti Wi-Fi |
 | Scrivere a una persona | Fn+4, seleziona il nickname, Invio |
 | Cambiare server, Wi-Fi o altre opzioni | Fn+1 |
+| Disattivare il clic della tastiera | Fn+1, seleziona Suono tasti, Invio per No |
 | Vedere il menu o la guida | G0 oppure Fn+8 |
 
 Per **cambiare server**, premi Fn+1 e seleziona il campo. Invio lo modifica,
@@ -30,6 +31,10 @@ sono visibili mentre le modifichi e mascherate nel riepilogo.
 Le frecce sono **Fn+;** su, **Fn+.** giù, **Fn+,** sinistra e **Fn+/** destra.
 Puoi tenere premute le frecce per scorrere e premere Invio senza rilasciare Fn.
 Fn+Backspace chiude una sola finestra per pressione.
+
+Il breve clic dei tasti è attivo in tutte le schermate. **Suono tasti** si salva
+nel profilo e resta separato da **Notifiche sonore**, che controlla gli avvisi
+dei messaggi. Un tasto tenuto premuto produce un solo clic.
 
 Se compare un errore, leggi l’avviso: un canale può richiedere una chiave,
 un invito o un account. La finestra server in Fn+3 conserva i messaggi tecnici.

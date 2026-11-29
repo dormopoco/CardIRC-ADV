@@ -1,5 +1,11 @@
 # Modifiche
 
+## 0.2.0 beta 3 — 29 novembre 2026
+
+- Breve clic a ogni nuova pressione della tastiera, inclusi modificatori, frecce e Invio, in tutte le schermate. Rilascio e ripetizione automatica restano silenziosi.
+- Opzione Suono tasti, inizialmente attiva e salvata per profilo. Notifiche sonore controlla separatamente gli avvisi dei messaggi; i due suoni usano canali audio distinti.
+- Migrazione dei profili precedenti senza cambiare gli indici dei campi esistenti; controlli su tutti i 56 tasti nelle nove schermate, pressioni mantenute, combinazioni Fn, salvataggio e guasti simulati.
+
 ## 0.2.0 beta 2 — 29 novembre 2026
 
 - Avvio automatico completo Wi-Fi → IRC → canali, attivo anche dopo migrazione dalla beta 1. Fn+0 annulla/scollega; navigare nelle finestre non annulla l’avvio.

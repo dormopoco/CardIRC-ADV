@@ -2,18 +2,19 @@
 
 Client IRC gratuito per **M5Stack Cardputer ADV (K132-Adv)**. Cerca canali, entra e chatta con la tastiera del dispositivo.
 
-**Versione attuale: 0.2.0 beta 2 · firmware USB · ESP32-S3 / flash 8 MB.**
+**Versione attuale: 0.2.0 beta 3 · firmware USB · ESP32-S3 / flash 8 MB.**
 
 ## Scarica
 
-**[Scarica il pacchetto completo 0.2.0 beta 2](https://github.com/dormopoco/CardIRC-ADV/releases/download/v0.2.0-beta.2/CardIRC-ADV-Pubblico-v0.2.0-beta.2.zip)**
+**[Scarica il pacchetto completo 0.2.0 beta 3](https://github.com/dormopoco/CardIRC-ADV/releases/download/v0.2.0-beta.3/CardIRC-ADV-Pubblico-v0.2.0-beta.3.zip)**
 
-[Pagina della release](https://github.com/dormopoco/CardIRC-ADV/releases/tag/v0.2.0-beta.2) · [SHA-256](https://github.com/dormopoco/CardIRC-ADV/releases/download/v0.2.0-beta.2/CardIRC-ADV-Pubblico-v0.2.0-beta.2.zip.sha256) · [Guida rapida](GUIDA-RAPIDA.md)
+[Pagina della release](https://github.com/dormopoco/CardIRC-ADV/releases/tag/v0.2.0-beta.3) · [SHA-256](https://github.com/dormopoco/CardIRC-ADV/releases/download/v0.2.0-beta.3/CardIRC-ADV-Pubblico-v0.2.0-beta.3.zip.sha256) · [Guida rapida](GUIDA-RAPIDA.md)
 
 L'archivio è di circa 105 MiB: include firmware, istruzioni, licenze e materiale per ricollegare le librerie. L'applicazione da scrivere nella flash è di circa **1,3 MB**. Il pacchetto completo contiene i materiali LGPL insieme al firmware.
 
 ## Cosa puoi fare
 
+- Clic della tastiera, disattivabile e salvato per profilo.
 - Scansione Wi-Fi e selezione della rete senza scrivere il nome a mano.
 - Connessione automatica a Wi-Fi, IRC e canali salvati all'accensione.
 - Elenco reale dei canali, ricerca per nome/argomento e accesso con Invio.
@@ -53,11 +54,13 @@ Dagli avvii successivi, accendi e attendi: in alto **AVVIO**, poi **IRC TLS** o 
 | Fn+8 / G0 | Guida / menu |
 | Fn+0 | Annulla o scollega; se scollegato, collega |
 
+**Suono tasti:** il clic è attivo inizialmente, anche su Fn e frecce. Per spegnerlo: Fn+1 → Suono tasti → Invio per No. Resta separato da Notifiche sonore e non si ripete tenendo premuto un tasto.
+
 Le frecce sono Fn+; / Fn+. / Fn+, / Fn+/. Puoi tenerle premute e confermare con Invio anche senza rilasciare Fn. Durante la modifica di un campo salva con Invio o annulla con Esc prima di cambiare schermata.
 
 ## Stato e limiti
 
-È una **beta**, verificata con test automatici di protocollo/cache e **15.615 controlli UI/tastiera**, incluse 5.000 azioni concatenate; avvio e rientro nel canale verificati sul Cardputer. Le prove dei tasti usano la mappa ufficiale ADV con adattatori per PC. Restano collaudi prolungati, altri dispositivi e prove pratiche Windows/Linux.
+È una **beta**, verificata con test automatici di protocollo/cache e **16.641 controlli UI/tastiera**, incluse 5.000 azioni concatenate; avvio, rientro nel canale e clic dei tasti verificati sul Cardputer. Le prove dei tasti usano la mappa ufficiale ADV con adattatori per PC. Restano collaudi prolungati, altri dispositivi e prove pratiche Windows/Linux.
 
 Non include tutte le funzioni di mIRC desktop: mancano mSL, DCC/XDCC, trasferimenti file, più reti simultanee e Unicode/emoji completi. La memoria della chat è limitata; la lista utenti conserva al massimo 1.024 nomi. Una rete può nascondere canali o richiedere account, invito o chiave.
 
