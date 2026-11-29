@@ -1,0 +1,2384 @@
+{
+  "format": "CardIRC component inventory 1",
+  "version": "0.2.0-beta.2",
+  "date": "2026-11-29",
+  "application": {
+    "copyright": "Paolo",
+    "license": "LicenseRef-CardIRC-Freeware-1.0",
+    "source": "private"
+  },
+  "components": [
+    {
+      "name": "Arduino-ESP32",
+      "version": "2.0.17",
+      "package": "3.20017.241212+sha.dcc1105b",
+      "license": "LGPL-2.1-or-later and per-file notices",
+      "source": "relink/vendor/framework-arduinoespressif32"
+    },
+    {
+      "name": "ESP-IDF",
+      "version": "4.4.7",
+      "revision": "38eeba213aa695aabfd6d89aa9f5078dbe5a94c3",
+      "license": "Apache-2.0 and per-component licenses",
+      "source": "https://github.com/espressif/esp-idf/tree/38eeba213aa695aabfd6d89aa9f5078dbe5a94c3"
+    },
+    {
+      "name": "M5Cardputer",
+      "version": "1.1.1",
+      "revision": "bf64d3178ab43928fa02365fbe3937cec99716ad",
+      "license": "MIT; embedded Adafruit BSD notices",
+      "source": "relink/lib/M5Cardputer"
+    },
+    {
+      "name": "M5Unified",
+      "version": "0.3.0",
+      "license": "MIT and per-file notices",
+      "source": "relink/lib/M5Unified"
+    },
+    {
+      "name": "M5GFX",
+      "version": "0.3.0",
+      "license": "MIT; BSD; IPA font and per-file notices",
+      "source": "relink/lib/M5GFX"
+    },
+    {
+      "name": "IRremote",
+      "version": "4.7.1",
+      "license": "MIT",
+      "source": "relink/lib/IRremote",
+      "role": "dependency sources; not a linked archive in this firmware"
+    },
+    {
+      "name": "GCC runtime and libstdc++",
+      "version": "8.4.0+2021r2-patch5",
+      "license": "GPL-3.0-or-later WITH GCC-exception-3.1"
+    },
+    {
+      "name": "newlib",
+      "license": "see newlib--COPYING.NEWLIB and COPYING.LIBGLOSS"
+    },
+    {
+      "name": "ISRG Root X1",
+      "source": "certs/isrgrootx1.pem",
+      "origin": "https://letsencrypt.org/certs/isrgrootx1.pem"
+    }
+  ],
+  "license_sources": [
+    {
+      "component": "esp32-wifi-lib",
+      "repository": "https://github.com/espressif/esp32-wifi-lib",
+      "revision": "f2aae4d44ec7908013066e69d29b9948846c335c",
+      "url": "https://raw.githubusercontent.com/espressif/esp32-wifi-lib/f2aae4d44ec7908013066e69d29b9948846c335c/LICENSE",
+      "file": "esp32-wifi-lib--LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "component": "esp-phy-lib",
+      "repository": "https://github.com/espressif/esp-phy-lib",
+      "revision": "dcfdccf6cc2fc02d0886624b7998c890d1a19b28",
+      "url": "https://raw.githubusercontent.com/espressif/esp-phy-lib/dcfdccf6cc2fc02d0886624b7998c890d1a19b28/LICENSE",
+      "file": "esp-phy-lib--LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "component": "esp32c3-bt-lib",
+      "repository": "https://github.com/espressif/esp32c3-bt-lib",
+      "revision": "e5c0f7256ecf5b5f8eb28c1793051a6b88f95124",
+      "url": "https://raw.githubusercontent.com/espressif/esp32c3-bt-lib/e5c0f7256ecf5b5f8eb28c1793051a6b88f95124/LICENSE",
+      "file": "esp32c3-bt-lib--LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "component": "mbedtls",
+      "repository": "https://github.com/espressif/mbedtls",
+      "revision": "2b8e772fc1cb0732cda3bae7d1e9d6f4cfaf63d9",
+      "url": "https://raw.githubusercontent.com/espressif/mbedtls/2b8e772fc1cb0732cda3bae7d1e9d6f4cfaf63d9/LICENSE",
+      "file": "mbedtls--LICENSE",
+      "sha256": "9b405ef4c89342f5eae1dd828882f931747f71001cfba7d114801039b52ad09b"
+    },
+    {
+      "component": "lwip",
+      "repository": "https://github.com/espressif/esp-lwip",
+      "revision": "a45be9e438f6cf9c54ec150581819c3b95d5af6b",
+      "url": "https://raw.githubusercontent.com/espressif/esp-lwip/a45be9e438f6cf9c54ec150581819c3b95d5af6b/COPYING",
+      "file": "lwip--COPYING",
+      "sha256": "8fb15ebdb19eb669e1d37fcd8e57a44c477fcc0e93a9ab0d181760965f94d5ed"
+    },
+    {
+      "component": "cJSON",
+      "repository": "https://github.com/DaveGamble/cJSON",
+      "revision": "87d8f0961a01bf09bef98ff89bae9fdec42181ee",
+      "url": "https://raw.githubusercontent.com/DaveGamble/cJSON/87d8f0961a01bf09bef98ff89bae9fdec42181ee/LICENSE",
+      "file": "cJSON--LICENSE",
+      "sha256": "a36dda207c36db5818729c54e7ad4e8b0c6fba847491ba64f372c1a2037b6d5c"
+    },
+    {
+      "component": "protobuf-c",
+      "repository": "https://github.com/protobuf-c/protobuf-c",
+      "revision": "abc67a11c6db271bedbb9f58be85d6f4e2ea8389",
+      "url": "https://raw.githubusercontent.com/protobuf-c/protobuf-c/abc67a11c6db271bedbb9f58be85d6f4e2ea8389/LICENSE",
+      "file": "protobuf-c--LICENSE",
+      "sha256": "b8999cb392cc5bbe8cd679de59584ad8d2f26033123e76f1d662fa14b9d4f287"
+    },
+    {
+      "component": "esp-littlefs",
+      "repository": "https://github.com/joltwallet/esp_littlefs",
+      "revision": "41873c2",
+      "url": "https://raw.githubusercontent.com/joltwallet/esp_littlefs/41873c2/LICENSE",
+      "file": "esp-littlefs--LICENSE",
+      "sha256": "b6bbf3bd17c2b5532bc25a7acf1760faac0b995d6e0ad8bec29435166727d4c5"
+    },
+    {
+      "component": "esp-rainmaker",
+      "repository": "https://github.com/espressif/esp-rainmaker",
+      "revision": "d8e9345",
+      "url": "https://raw.githubusercontent.com/espressif/esp-rainmaker/d8e9345/LICENSE",
+      "file": "esp-rainmaker--LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "component": "esp-dsp",
+      "repository": "https://github.com/espressif/esp-dsp",
+      "revision": "9b4a8b4",
+      "url": "https://raw.githubusercontent.com/espressif/esp-dsp/9b4a8b4/LICENSE",
+      "file": "esp-dsp--LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "component": "esp-dl",
+      "repository": "https://github.com/espressif/esp-dl",
+      "revision": "0632d24",
+      "url": "https://raw.githubusercontent.com/espressif/esp-dl/0632d24/LICENSE",
+      "file": "esp-dl--LICENSE",
+      "sha256": "3513f1605ebcc227f7364956f6c30a303412597e232648cb3090e76697ca5aa3"
+    },
+    {
+      "component": "esp32-camera",
+      "repository": "https://github.com/espressif/esp32-camera",
+      "revision": "f0bb429",
+      "url": "https://raw.githubusercontent.com/espressif/esp32-camera/f0bb429/LICENSE",
+      "file": "esp32-camera--LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "component": "tinyusb",
+      "repository": "https://github.com/hathach/tinyusb",
+      "revision": "a0e5626bc",
+      "url": "https://raw.githubusercontent.com/hathach/tinyusb/a0e5626bc/LICENSE",
+      "file": "tinyusb--LICENSE",
+      "sha256": "b171720e8a442e7a3957d83c62cd3299dbb29da3db534cc626f9dded0de2ca44"
+    },
+    {
+      "component": "asio",
+      "repository": "https://github.com/espressif/asio",
+      "revision": "f31694c9f1746ba189a4bcae2e34db15135ddb22",
+      "url": "https://raw.githubusercontent.com/espressif/asio/f31694c9f1746ba189a4bcae2e34db15135ddb22/asio/COPYING",
+      "file": "asio--asio--COPYING",
+      "sha256": "3b50d6b2605a7b83c76223c483502ae4b46b1b432f13be6b00f8a91de061f188"
+    },
+    {
+      "component": "nghttp2",
+      "repository": "https://github.com/nghttp2/nghttp2",
+      "revision": "e2bc59bec9004bca47df961cbbad20664d7e53b2",
+      "url": "https://raw.githubusercontent.com/nghttp2/nghttp2/e2bc59bec9004bca47df961cbbad20664d7e53b2/COPYING",
+      "file": "nghttp2--COPYING",
+      "sha256": "6b94f3abc1aabd0c72a7c7d92a77f79dda7c8a0cb3df839a97890b4116a2de2a"
+    },
+    {
+      "component": "nghttp2",
+      "repository": "https://github.com/nghttp2/nghttp2",
+      "revision": "e2bc59bec9004bca47df961cbbad20664d7e53b2",
+      "url": "https://raw.githubusercontent.com/nghttp2/nghttp2/e2bc59bec9004bca47df961cbbad20664d7e53b2/LICENSE",
+      "file": "nghttp2--LICENSE",
+      "sha256": "f0518afc0a555337bac2f0fb37d33cdee6111983da69aaa504a1876beeddfde0"
+    },
+    {
+      "component": "tinycbor",
+      "repository": "https://github.com/intel/tinycbor",
+      "revision": "7c349dbb6b8d76db39383b226d3ebdf59b8ab37d",
+      "url": "https://raw.githubusercontent.com/intel/tinycbor/7c349dbb6b8d76db39383b226d3ebdf59b8ab37d/LICENSE",
+      "file": "tinycbor--LICENSE",
+      "sha256": "3c6ba0b5bfa7830505301ffb336a17b0748e0d61c4d34216e9dc98f10e40395e"
+    },
+    {
+      "component": "spiffs",
+      "repository": "https://github.com/pellepl/spiffs",
+      "revision": "0dbb3f71c5f6fae3747a9d935372773762baf852",
+      "url": "https://raw.githubusercontent.com/pellepl/spiffs/0dbb3f71c5f6fae3747a9d935372773762baf852/LICENSE",
+      "file": "spiffs--LICENSE",
+      "sha256": "d19257540156a51ed50c2378e7159066415d8bbbe147779f8deb0d3e73f1b0a7"
+    },
+    {
+      "component": "libsodium",
+      "repository": "https://github.com/jedisct1/libsodium",
+      "revision": "4f5e89fa84ce1d178a6765b8b46f2b6f91216677",
+      "url": "https://raw.githubusercontent.com/jedisct1/libsodium/4f5e89fa84ce1d178a6765b8b46f2b6f91216677/LICENSE",
+      "file": "libsodium--LICENSE",
+      "sha256": "dea1855c9809f3faf22aa4a1fba20ec8af5a5587f23115012e5b98279cedc4af"
+    },
+    {
+      "component": "libcoap",
+      "repository": "https://github.com/obgm/libcoap",
+      "revision": "3aa11612c143c9734d72022720f33e12506f7a2c",
+      "url": "https://raw.githubusercontent.com/obgm/libcoap/3aa11612c143c9734d72022720f33e12506f7a2c/COPYING",
+      "file": "libcoap--COPYING",
+      "sha256": "09dd86a017bad210527085008cbf706609c58210897b69845af14099577e7eb7"
+    },
+    {
+      "component": "libcoap",
+      "repository": "https://github.com/obgm/libcoap",
+      "revision": "3aa11612c143c9734d72022720f33e12506f7a2c",
+      "url": "https://raw.githubusercontent.com/obgm/libcoap/3aa11612c143c9734d72022720f33e12506f7a2c/LICENSE",
+      "file": "libcoap--LICENSE",
+      "sha256": "c5625e704d52deade1c9b2d7931ac8593be147ba63af62b53b8c7e309b7eaeb9"
+    },
+    {
+      "component": "Unity",
+      "repository": "https://github.com/ThrowTheSwitch/Unity",
+      "revision": "7d2bf62b7e6afaf38153041a9d53c21aeeca9a25",
+      "url": "https://raw.githubusercontent.com/ThrowTheSwitch/Unity/7d2bf62b7e6afaf38153041a9d53c21aeeca9a25/docs/license.txt",
+      "file": "Unity--docs--license.txt",
+      "sha256": "3ed9b51da86f52c729c96cc99fdde6444b2297c788a9cf4ad1d3649dc34c4985"
+    },
+    {
+      "component": "CMock",
+      "repository": "https://github.com/ThrowTheSwitch/CMock",
+      "revision": "eeecc49ce8af123cf8ad40efdb9673e37b56230f",
+      "url": "https://raw.githubusercontent.com/ThrowTheSwitch/CMock/eeecc49ce8af123cf8ad40efdb9673e37b56230f/LICENSE.txt",
+      "file": "CMock--LICENSE.txt",
+      "sha256": "a228c2871b9a779a6542a49470c5b567f2806dddcbcf90af861bb4d39291626c"
+    },
+    {
+      "component": "expat",
+      "repository": "https://github.com/libexpat/libexpat",
+      "revision": "454c6105bc2d0ea2521b8f8f7a5161c2abd8c386",
+      "url": "https://raw.githubusercontent.com/libexpat/libexpat/454c6105bc2d0ea2521b8f8f7a5161c2abd8c386/COPYING",
+      "file": "expat--COPYING",
+      "sha256": "122f2c27000472a201d337b9b31f7eb2b52d091b02857061a8880371612d9534"
+    },
+    {
+      "component": "littlefs",
+      "repository": "https://github.com/littlefs-project/littlefs",
+      "revision": "f53a0cc961a8acac85f868b431d2f3e58e447ba3",
+      "url": "https://raw.githubusercontent.com/littlefs-project/littlefs/f53a0cc961a8acac85f868b431d2f3e58e447ba3/LICENSE.md",
+      "file": "littlefs--LICENSE.md",
+      "sha256": "0cb4ff1daf5fdc1359c6a6ee3116092f08fc100c9d58b1b77ab17bfd801f856d"
+    },
+    {
+      "component": "esp-insights",
+      "repository": "https://github.com/espressif/esp-insights",
+      "revision": "203a87f671710295579404f7d4c62a8a5e25ae7c",
+      "url": "https://raw.githubusercontent.com/espressif/esp-insights/203a87f671710295579404f7d4c62a8a5e25ae7c/LICENSE",
+      "file": "esp-insights--LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "component": "Adafruit-TCA8418",
+      "repository": "https://github.com/adafruit/Adafruit_TCA8418",
+      "revision": "1.0.2",
+      "url": "https://raw.githubusercontent.com/adafruit/Adafruit_TCA8418/1.0.2/license.txt",
+      "file": "Adafruit-TCA8418--license.txt",
+      "sha256": "39dfc394bfd96f038e4629076ecf0a094275473fac1cafe45b25420978d4a320"
+    }
+  ],
+  "link_inputs": [
+    {
+      "path": "toolchain/bin/../lib/gcc/xtensa-esp32s3-elf/8.4.0/../../../../xtensa-esp32s3-elf/lib/no-rtti/crt0.o",
+      "sha256": "8c38b79e97e5054e6869c8adfc8c828d65f40c6e62d5557a534db6c6a63135b7"
+    },
+    {
+      "path": "toolchain/bin/../lib/gcc/xtensa-esp32s3-elf/8.4.0/no-rtti/crti.o",
+      "sha256": "d3aac28fba24865ae7244e03d60490499024c717f717d96d7877a3b517f3b4de"
+    },
+    {
+      "path": "toolchain/bin/../lib/gcc/xtensa-esp32s3-elf/8.4.0/no-rtti/crtbegin.o",
+      "sha256": "02253ebecca78413909fd20ee011c8c056dfaf673accff36a4cdb7c28fd17159"
+    },
+    {
+      "path": "build/src/main.cpp.o",
+      "sha256": "2273795e681d9b1603b231539fa4f23f64cfe418a69ea87ffbbf01f6b7af4e01"
+    },
+    {
+      "path": "build/lib509/libSPI.a",
+      "sha256": "dbf9bc2692228670f81f0d3767c46ad2da6afbd2c355a199e46af8a0ec387f63"
+    },
+    {
+      "path": "build/libe7e/libWire.a",
+      "sha256": "4c92515f56c31c44a9078694f97c49313f766c4f1529696d57745d4902a30cfe"
+    },
+    {
+      "path": "build/lib30f/libM5GFX.a",
+      "sha256": "7441a5f1e44504fd3412ee1cc2c1219f41d1a1c8725c6131a134afeea2317d0b"
+    },
+    {
+      "path": "build/libaa1/libM5Unified.a",
+      "sha256": "ae47179e44da7d4e3284cd3ac960c07a4f323785531b33c422f1ffd737b17612"
+    },
+    {
+      "path": "build/lib9ce/libM5Cardputer.a",
+      "sha256": "d7a607fa4e4cb53d8fff9d4f94c72994523923e9585b571bafcb5dd616756837"
+    },
+    {
+      "path": "build/lib696/libFS.a",
+      "sha256": "498a5b767b4270d403a264c57b5f95d6947c41f69353a545918bdca7942959ca"
+    },
+    {
+      "path": "build/lib433/libLittleFS.a",
+      "sha256": "b83883db7b8d765bece4e454751df160d770d620bded74bc0f658eff79cb2e75"
+    },
+    {
+      "path": "build/liba82/libSD.a",
+      "sha256": "0c4497b223d127a2c2b530e950a1cda5777d51551b4895f1ff90e4c963999057"
+    },
+    {
+      "path": "build/lib2f8/libWiFi.a",
+      "sha256": "3369a32c36d577c4d4d5722e133dd13cec7fdc2a9ea0e711700faf782a59c8c6"
+    },
+    {
+      "path": "build/lib095/libWiFiClientSecure.a",
+      "sha256": "081dc970a568ca867afe851750915f7afd489a040d793407670d0e357e6420d9"
+    },
+    {
+      "path": "build/lib143/libPreferences.a",
+      "sha256": "4681dfcf8ddc89c5f2c1795edf3253159c3206659060aef13c27f82ee8c7e4a1"
+    },
+    {
+      "path": "build/libFrameworkArduino.a",
+      "sha256": "8db9d81e38fc7ef3bb0014500a028b3728eb8ff573a7d17c3e598f167906f241"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_ringbuf.a",
+      "sha256": "71dedf0f14aa64031c973b73279a88f9c4ec83ccfef331fe01e3532183cafc8c"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libefuse.a",
+      "sha256": "c65c8266bfa4170e534f9e3a9c744566f09f1f8e71da6bdf60ce9488be5a1ff2"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_ipc.a",
+      "sha256": "2bdbbe5e2669143738b2bbd89203eda25476960b5d4f6ce15c512513ae36fcc5"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libdriver.a",
+      "sha256": "b8ab992d477263dba3306c057af7cb08f2808a22bc6aeec668c3a0d20e189773"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_pm.a",
+      "sha256": "60529aeaf1cd94b41983383ceec240d1f43256f86faf8d9357f9e7d6050d9191"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libmbedtls.a",
+      "sha256": "a0f331245feb5cf4fe8d9f99b03d34d64f10e38d8a8d680e35b34ec82aa3cf9e"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libapp_update.a",
+      "sha256": "63b0e765f044b9c4f58e8b4c5643daa902bb243210747e8b1df88c67c4520f9d"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/dio_qspi/libbootloader_support.a",
+      "sha256": "569a073995d954de64877037de9f211c9f711d3bbe4755b316f8bcf6aab3fc6d"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/dio_qspi/libspi_flash.a",
+      "sha256": "4c77def03da5246cf4033d50d27ad585ce6202e1b555b1959b800b470db2957a"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libnvs_flash.a",
+      "sha256": "f4163a6e3bb66867d06c5e7f33226f1941f123b77f358cc02e30021b1a2bf983"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libpthread.a",
+      "sha256": "c99c47275fdf44c290e154b83b16cc0a62427a82d2875409e0eafe2945088ab1"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_gdbstub.a",
+      "sha256": "fa1ebc107e6cbd645e8c0af361cbc2c023f2bacf431eaec50baad5fe5ca23329"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libespcoredump.a",
+      "sha256": "8f8b9e9d1e7853232b113cff78c0e62f8939fc4026abd190512134d985695392"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_phy.a",
+      "sha256": "b63a6ce02ad6490c3351964f2d901c2d468f3865a7d64187a287ae66eba7b3e1"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/dio_qspi/libesp_system.a",
+      "sha256": "2a58caf364f9417c0c81ed0509fc21b3db4a23b6bd75940937de8d10dc8d048a"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_rom.a",
+      "sha256": "fd3ad8b4552687a2722288fdf8069e43ab01440196dbf3cd6c77cb994be2fbd6"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libhal.a",
+      "sha256": "ba8f1f141062b0b567029d0bf21ed4981426870f8ae2d33ba1bfd91d32bf5fc7"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libvfs.a",
+      "sha256": "b70865ab418f4f4cc516e234e0011e975164f70b3282df197fd325b061308ed9"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_eth.a",
+      "sha256": "ae4966a227553730bd9ab1bf19bfc5179aa1c13ae09374670c2b831215d9b3d1"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libtcpip_adapter.a",
+      "sha256": "624b198973b01d0df08d758fd1911ab221f006650f40e46c955c8e394fa2c09a"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_netif.a",
+      "sha256": "0d67fa2f45582ae11364fce8237146c9db9ead20cf5bf19cb15cd47d93a9c4de"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_event.a",
+      "sha256": "32b0bdae4f59c6f09fab85c221cd459b4a44567ca4ad753807f9f7172eac70b2"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libwpa_supplicant.a",
+      "sha256": "fdef973bbfa85c926c5a8266c34cfe0f4aab83d6a835522b24356afe31f52b31"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_wifi.a",
+      "sha256": "cb06edb694b149bed9b9691be7942281549868e5e59624036da4ccaeb7d72175"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libconsole.a",
+      "sha256": "e3382f9489c8f926e112edd12e945d50e0b25d3279dbe9dd41cdcd4b9d72868e"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/liblwip.a",
+      "sha256": "8d9f1c6ef5abcf086759e3032938ef8df2c06125c0735242a0a079d277ef593d"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/liblog.a",
+      "sha256": "6ebbc908c98f6dca8a03533e95877d217b21a8a7777bfe0cded98dc228f4a2fc"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libheap.a",
+      "sha256": "8108f23266178230dc27c03ac62b538a990a2a90d638503e3a1f3c482ea41513"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libsoc.a",
+      "sha256": "a484ab659effaaecbd5fe75d20d4ef293e1a54de5034f10add071d597c7fae45"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/dio_qspi/libesp_hw_support.a",
+      "sha256": "b9b412df462a8eed8a4bd5e4ed6bf13c0c0271cec5fed97ff08bf9a0bf922308"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libxtensa.a",
+      "sha256": "42eda0b774a63e71e4b3b4ea983aa2a45374779eae270786272d93cfc30f1293"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_common.a",
+      "sha256": "aa3b7a5f964bc7c7bfae623e64b15b695db268dd704b1fa7f967dad519f67b5f"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_timer.a",
+      "sha256": "b09bd4231f011c0dc6f09900aa05f6df48f237d34b78965c746f777f5e9fc7bc"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/dio_qspi/libfreertos.a",
+      "sha256": "258c4cc7c1d878cfb2a0a5a76344e4b4e8db326da95b4471f99430c8557c82f8"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libnewlib.a",
+      "sha256": "dbac7546c93c387a82f3a83cf6985468ad0c26177c391251bde37dac7725511f"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libcxx.a",
+      "sha256": "295951e87b7152a7364d45f5435ac24408a80dbe32fedf326e97edda8fc60412"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libapp_trace.a",
+      "sha256": "c1e33edb42a33bf9b8951c6de2e47863648c4674748ccf8ec18913b5caf765c9"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libasio.a",
+      "sha256": "f53018deffaefe4c7023896dd0cae4f7345f7b270bad478b93acc0f91e694a30"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libbt.a",
+      "sha256": "48fe8a1427a6476e2a8671bc893bd0e346d1658f3714b97d25ca091487748365"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libcbor.a",
+      "sha256": "4189c645c727e82447e03a2a2ae0733f11f78710fffb306df3fd29cd343454eb"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libunity.a",
+      "sha256": "3b31b33f1281e2e9b820fb8d8ff598ac8154c10a4c625c7b7b0f5178e282edeb"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libcmock.a",
+      "sha256": "5a605f2560e004eb6734df4ce01abfbec2eeca4cb7a5a923f3719a845537da9f"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libcoap.a",
+      "sha256": "d89cfead76434cea9bf9861aed8cc169dbddfd1fdc27de149673d723ae18068a"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libnghttp.a",
+      "sha256": "36d44ae847089dbe4d34c65c03c716339c21a6f4ea1bda92453e4d14abeb6553"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp-tls.a",
+      "sha256": "6d2dd94cc146ab8a1ac69dfbda847ab18d016c02dd68ae705aa9dbf40ed656cb"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_adc_cal.a",
+      "sha256": "36de51bcb789367a734fc0bec4ffc1fc375efeb94382a6c420bf239654d6128e"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_hid.a",
+      "sha256": "4951da0347c7252644ae882425b8349d81856b5a66fa53f54040f3fc771047ab"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libtcp_transport.a",
+      "sha256": "6fa6838f8970314726ae00f3b03502a6a20c0233c0c0a50358585e6d420fe27f"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_http_client.a",
+      "sha256": "c7d745a8e184d49744e691f77e23915b401285f901a9db0f7abfe84867e151e1"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_http_server.a",
+      "sha256": "863d6ce6aaac626c15dfcdac61a3e49edd972c869a67dd87267b26b0827ca1ef"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_https_ota.a",
+      "sha256": "7fe8a6201f48e8b1cc65ce7e619e9bce2b060194169d199ec61640e8a260c9cc"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_https_server.a",
+      "sha256": "3a4c175188c0e1b83fdd5cf118ca6bac9e4eca8c023f4bbf3b34cad60cbf819a"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_lcd.a",
+      "sha256": "941461c7062cdd9eedcf018563a8b3009867c8241bb55659265b6a58804b96aa"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libprotobuf-c.a",
+      "sha256": "572cd13dc4da5164bd18f1591e3c94731148566ddc0de98aa6c90132f493bacd"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libprotocomm.a",
+      "sha256": "3858c1b234129522a6bbbbdb07537fa0d6b619ef44725d290beedef238b79eb3"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libmdns.a",
+      "sha256": "a4055b24d4a2cd4571d3e53b3051e884fc06bb1b22f85fb43935688f246fe1d7"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_local_ctrl.a",
+      "sha256": "81d5158f2bc66ef9bc94f76c891b9585a7a8425029913632e554c843a672eecf"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libsdmmc.a",
+      "sha256": "3d931638849913b5db617128bd8f8c3b48f938bb17e7ddea7802670065111099"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_serial_slave_link.a",
+      "sha256": "17d103316eea8833ee54ed165918a93059b3b846010089a8e1a0dde1d9f221fc"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_websocket_client.a",
+      "sha256": "0abb0437fb76d047769108f0c2de48c75271b3f33e439e3f82ee003a0c6ff927"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libexpat.a",
+      "sha256": "8a7e04a3aebb639ad7297948fd1de2de1db9c89708739e014ffcceeb8ef2b651"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libwear_levelling.a",
+      "sha256": "e724935311df79b6cc5f07596f4097c032a8a65daa50544f68b891da05b19ea9"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libfatfs.a",
+      "sha256": "b92f42246e5b802e498866f9748fcfda47309cf8757062b60d9fbfd76f3fff2a"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libfreemodbus.a",
+      "sha256": "0ff02a3a3d10461786abaa9b9a9f5bd9c0b48ae2214a029d7732bb66431c3d0b"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libjsmn.a",
+      "sha256": "bf5d5416894ef295caafcb5a790961ca2053240e79925bf7de1e8b6d631bdcc1"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libjson.a",
+      "sha256": "04a1df04bb1e0dce3326f511ed68f317081e08caf4f094d6cb4eab172119e2f6"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/liblibsodium.a",
+      "sha256": "4066d3e07b4c4e9c481c01ba1bf64c52a373e019fe315a58cf88717842289513"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libmqtt.a",
+      "sha256": "c94df728c80f5ed6f80866751bdf83eea929533bc9bcc86e959cf251b1113e44"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libopenssl.a",
+      "sha256": "5d81c29a4356ed9723db5381bfa350d4031ec9303a1412f16a9b79910bd59caa"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libperfmon.a",
+      "sha256": "5b60444ea1f2d5a628f236a99910c99a92d91dc65f9628dd6446ea1653460d7a"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libspiffs.a",
+      "sha256": "1df938532105275f2a9e90984e1d8d6b22a3914a8112d78750722b1e0255c904"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libusb.a",
+      "sha256": "0582c91a210f232957defa94c4f6f8f8a3d087b36f9e03a0d054f728a38c4ebc"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libulp.a",
+      "sha256": "38dccce6d6002008cc5f7bc40399a470f2f0a9f5a0e8eb9699b5f92e616262f8"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libwifi_provisioning.a",
+      "sha256": "ee55767957e3bb116f670f1ba0a46f0ceadc4c5292884dcc6f7c5ab63c08f7e9"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/librmaker_common.a",
+      "sha256": "f54270c00edbcfb23c9160b90d40630fe49d41e0591968d427daaf27e69ac5c5"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_diagnostics.a",
+      "sha256": "69f28fb584e5a44cab0739d53679e78304e45d42ebd76f3e12eb8cf5d973007a"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/librtc_store.a",
+      "sha256": "e3f8c0db59afcc133053d5e6e3165dd7a3d762628552a86380c7325005bf554d"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_insights.a",
+      "sha256": "6b6fbb89f5ef66e4182c71a1d84c21a2c6cbad1b494059531a8d7d815ddeb8a0"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libjson_parser.a",
+      "sha256": "e97c356c71751b88a0f940c425427e88b78201377644e488b37283d9ba1b8d61"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libjson_generator.a",
+      "sha256": "45b2c10ba1212b7f6fdae768cacc973e12274aea23400e98dbabc7ec38d674db"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_schedule.a",
+      "sha256": "07b119af04c80ee1a81eea532f50655bda507fb13a31283913e68bbdb76bbad9"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libespressif__esp_secure_cert_mgr.a",
+      "sha256": "eb2a83d1ce100bcc1f06c31cfdb14c0414f634ad575fb3855ee55253adb9342e"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_rainmaker.a",
+      "sha256": "16d53cc7a1bdaff19c2ca72240c01be9d48ddf53bd1b4bfe4d690891a8d25f4b"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libgpio_button.a",
+      "sha256": "17958cb7cdbc2b7f73754d801a7de99efef58bd9afdc644abb5e32182018f1d6"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libqrcode.a",
+      "sha256": "b699ebaff79cb92b0ea1351f57c9d692103928bf608d378a0800ec7f64783179"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libws2812_led.a",
+      "sha256": "3a03d79dcefd869f095d104f456f13e8884d74ba8f17d942b3a5425883682e2f"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp32-camera.a",
+      "sha256": "3d33f69109171788fcec92148499bb5766e348dbdbe79aa50bfb19180cbde716"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_littlefs.a",
+      "sha256": "74c97ecd4b9f2763d7a888b1947638b9188c7310b3815641fcf16fd548342199"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libespressif__esp-dsp.a",
+      "sha256": "19200248fc9ba4037f372db461874bec410960ebef60346b81070bc7382fd879"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libfb_gfx.a",
+      "sha256": "a1974c26383533b9c8a3eb0881254307f6b186bdad59553e8f6bc4eaaadbad00"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libasio.a",
+      "sha256": "f53018deffaefe4c7023896dd0cae4f7345f7b270bad478b93acc0f91e694a30"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libcmock.a",
+      "sha256": "5a605f2560e004eb6734df4ce01abfbec2eeca4cb7a5a923f3719a845537da9f"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libunity.a",
+      "sha256": "3b31b33f1281e2e9b820fb8d8ff598ac8154c10a4c625c7b7b0f5178e282edeb"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libcoap.a",
+      "sha256": "d89cfead76434cea9bf9861aed8cc169dbddfd1fdc27de149673d723ae18068a"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_lcd.a",
+      "sha256": "941461c7062cdd9eedcf018563a8b3009867c8241bb55659265b6a58804b96aa"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_websocket_client.a",
+      "sha256": "0abb0437fb76d047769108f0c2de48c75271b3f33e439e3f82ee003a0c6ff927"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libexpat.a",
+      "sha256": "8a7e04a3aebb639ad7297948fd1de2de1db9c89708739e014ffcceeb8ef2b651"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libfreemodbus.a",
+      "sha256": "0ff02a3a3d10461786abaa9b9a9f5bd9c0b48ae2214a029d7732bb66431c3d0b"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libjsmn.a",
+      "sha256": "bf5d5416894ef295caafcb5a790961ca2053240e79925bf7de1e8b6d631bdcc1"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/liblibsodium.a",
+      "sha256": "4066d3e07b4c4e9c481c01ba1bf64c52a373e019fe315a58cf88717842289513"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libperfmon.a",
+      "sha256": "5b60444ea1f2d5a628f236a99910c99a92d91dc65f9628dd6446ea1653460d7a"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libusb.a",
+      "sha256": "0582c91a210f232957defa94c4f6f8f8a3d087b36f9e03a0d054f728a38c4ebc"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_adc_cal.a",
+      "sha256": "36de51bcb789367a734fc0bec4ffc1fc375efeb94382a6c420bf239654d6128e"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_hid.a",
+      "sha256": "4951da0347c7252644ae882425b8349d81856b5a66fa53f54040f3fc771047ab"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libfatfs.a",
+      "sha256": "b92f42246e5b802e498866f9748fcfda47309cf8757062b60d9fbfd76f3fff2a"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libwear_levelling.a",
+      "sha256": "e724935311df79b6cc5f07596f4097c032a8a65daa50544f68b891da05b19ea9"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libopenssl.a",
+      "sha256": "5d81c29a4356ed9723db5381bfa350d4031ec9303a1412f16a9b79910bd59caa"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libspiffs.a",
+      "sha256": "1df938532105275f2a9e90984e1d8d6b22a3914a8112d78750722b1e0255c904"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_insights.a",
+      "sha256": "6b6fbb89f5ef66e4182c71a1d84c21a2c6cbad1b494059531a8d7d815ddeb8a0"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libcbor.a",
+      "sha256": "4189c645c727e82447e03a2a2ae0733f11f78710fffb306df3fd29cd343454eb"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_diagnostics.a",
+      "sha256": "69f28fb584e5a44cab0739d53679e78304e45d42ebd76f3e12eb8cf5d973007a"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/librtc_store.a",
+      "sha256": "e3f8c0db59afcc133053d5e6e3165dd7a3d762628552a86380c7325005bf554d"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_rainmaker.a",
+      "sha256": "16d53cc7a1bdaff19c2ca72240c01be9d48ddf53bd1b4bfe4d690891a8d25f4b"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_local_ctrl.a",
+      "sha256": "81d5158f2bc66ef9bc94f76c891b9585a7a8425029913632e554c843a672eecf"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_https_server.a",
+      "sha256": "3a4c175188c0e1b83fdd5cf118ca6bac9e4eca8c023f4bbf3b34cad60cbf819a"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libwifi_provisioning.a",
+      "sha256": "ee55767957e3bb116f670f1ba0a46f0ceadc4c5292884dcc6f7c5ab63c08f7e9"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libprotocomm.a",
+      "sha256": "3858c1b234129522a6bbbbdb07537fa0d6b619ef44725d290beedef238b79eb3"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libbt.a",
+      "sha256": "48fe8a1427a6476e2a8671bc893bd0e346d1658f3714b97d25ca091487748365"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/ld/libbtdm_app.a",
+      "sha256": "3a766cbdf78cde3d2d0eee40bf601c09be88c6589a629815e8d59b91b271d1dc"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libprotobuf-c.a",
+      "sha256": "572cd13dc4da5164bd18f1591e3c94731148566ddc0de98aa6c90132f493bacd"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libmdns.a",
+      "sha256": "a4055b24d4a2cd4571d3e53b3051e884fc06bb1b22f85fb43935688f246fe1d7"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libjson.a",
+      "sha256": "04a1df04bb1e0dce3326f511ed68f317081e08caf4f094d6cb4eab172119e2f6"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libjson_parser.a",
+      "sha256": "e97c356c71751b88a0f940c425427e88b78201377644e488b37283d9ba1b8d61"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libjson_generator.a",
+      "sha256": "45b2c10ba1212b7f6fdae768cacc973e12274aea23400e98dbabc7ec38d674db"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_schedule.a",
+      "sha256": "07b119af04c80ee1a81eea532f50655bda507fb13a31283913e68bbdb76bbad9"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libespressif__esp_secure_cert_mgr.a",
+      "sha256": "eb2a83d1ce100bcc1f06c31cfdb14c0414f634ad575fb3855ee55253adb9342e"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libqrcode.a",
+      "sha256": "b699ebaff79cb92b0ea1351f57c9d692103928bf608d378a0800ec7f64783179"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/librmaker_common.a",
+      "sha256": "f54270c00edbcfb23c9160b90d40630fe49d41e0591968d427daaf27e69ac5c5"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libmqtt.a",
+      "sha256": "c94df728c80f5ed6f80866751bdf83eea929533bc9bcc86e959cf251b1113e44"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libarduino_tinyusb.a",
+      "sha256": "45aea2035b431e8278920806f6a4fdd59893f93a012de75c076ee3b7c7ebdb51"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/ld/libcat_face_detect.a",
+      "sha256": "2f6bbb5a4663e245085c1f7ba9730c32fbcb139b32e9f273e6f4da4eee210115"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/ld/libhuman_face_detect.a",
+      "sha256": "7e39dc53e408accf972abb924209cd5dd389f378b68348bfe0fda930236ff1e0"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/ld/libcolor_detect.a",
+      "sha256": "ab31465ed19b7c777df2ba0e0b1ea7003f8d2fc76798c0b6c7162f19bceff9c7"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/ld/libmfn.a",
+      "sha256": "282ae0b5762e64749d757a0ab76ef9efd8fd0b4119580b4ade1326e6c5e3b3b7"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/ld/libdl.a",
+      "sha256": "1740f50d06bb8dd81458182610a0f39734f31a4d0bc361f6b1accf8aaa0be1f1"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_ringbuf.a",
+      "sha256": "71dedf0f14aa64031c973b73279a88f9c4ec83ccfef331fe01e3532183cafc8c"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libefuse.a",
+      "sha256": "c65c8266bfa4170e534f9e3a9c744566f09f1f8e71da6bdf60ce9488be5a1ff2"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_ipc.a",
+      "sha256": "2bdbbe5e2669143738b2bbd89203eda25476960b5d4f6ce15c512513ae36fcc5"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libdriver.a",
+      "sha256": "b8ab992d477263dba3306c057af7cb08f2808a22bc6aeec668c3a0d20e189773"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_pm.a",
+      "sha256": "60529aeaf1cd94b41983383ceec240d1f43256f86faf8d9357f9e7d6050d9191"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libmbedtls.a",
+      "sha256": "a0f331245feb5cf4fe8d9f99b03d34d64f10e38d8a8d680e35b34ec82aa3cf9e"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libapp_update.a",
+      "sha256": "63b0e765f044b9c4f58e8b4c5643daa902bb243210747e8b1df88c67c4520f9d"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/dio_qspi/libbootloader_support.a",
+      "sha256": "569a073995d954de64877037de9f211c9f711d3bbe4755b316f8bcf6aab3fc6d"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/dio_qspi/libspi_flash.a",
+      "sha256": "4c77def03da5246cf4033d50d27ad585ce6202e1b555b1959b800b470db2957a"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libnvs_flash.a",
+      "sha256": "f4163a6e3bb66867d06c5e7f33226f1941f123b77f358cc02e30021b1a2bf983"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libpthread.a",
+      "sha256": "c99c47275fdf44c290e154b83b16cc0a62427a82d2875409e0eafe2945088ab1"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_gdbstub.a",
+      "sha256": "fa1ebc107e6cbd645e8c0af361cbc2c023f2bacf431eaec50baad5fe5ca23329"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libespcoredump.a",
+      "sha256": "8f8b9e9d1e7853232b113cff78c0e62f8939fc4026abd190512134d985695392"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_phy.a",
+      "sha256": "b63a6ce02ad6490c3351964f2d901c2d468f3865a7d64187a287ae66eba7b3e1"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/dio_qspi/libesp_system.a",
+      "sha256": "2a58caf364f9417c0c81ed0509fc21b3db4a23b6bd75940937de8d10dc8d048a"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_rom.a",
+      "sha256": "fd3ad8b4552687a2722288fdf8069e43ab01440196dbf3cd6c77cb994be2fbd6"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libhal.a",
+      "sha256": "ba8f1f141062b0b567029d0bf21ed4981426870f8ae2d33ba1bfd91d32bf5fc7"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libvfs.a",
+      "sha256": "b70865ab418f4f4cc516e234e0011e975164f70b3282df197fd325b061308ed9"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_eth.a",
+      "sha256": "ae4966a227553730bd9ab1bf19bfc5179aa1c13ae09374670c2b831215d9b3d1"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libtcpip_adapter.a",
+      "sha256": "624b198973b01d0df08d758fd1911ab221f006650f40e46c955c8e394fa2c09a"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_netif.a",
+      "sha256": "0d67fa2f45582ae11364fce8237146c9db9ead20cf5bf19cb15cd47d93a9c4de"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_event.a",
+      "sha256": "32b0bdae4f59c6f09fab85c221cd459b4a44567ca4ad753807f9f7172eac70b2"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libwpa_supplicant.a",
+      "sha256": "fdef973bbfa85c926c5a8266c34cfe0f4aab83d6a835522b24356afe31f52b31"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_wifi.a",
+      "sha256": "cb06edb694b149bed9b9691be7942281549868e5e59624036da4ccaeb7d72175"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libconsole.a",
+      "sha256": "e3382f9489c8f926e112edd12e945d50e0b25d3279dbe9dd41cdcd4b9d72868e"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/liblwip.a",
+      "sha256": "8d9f1c6ef5abcf086759e3032938ef8df2c06125c0735242a0a079d277ef593d"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/liblog.a",
+      "sha256": "6ebbc908c98f6dca8a03533e95877d217b21a8a7777bfe0cded98dc228f4a2fc"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libheap.a",
+      "sha256": "8108f23266178230dc27c03ac62b538a990a2a90d638503e3a1f3c482ea41513"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libsoc.a",
+      "sha256": "a484ab659effaaecbd5fe75d20d4ef293e1a54de5034f10add071d597c7fae45"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/dio_qspi/libesp_hw_support.a",
+      "sha256": "b9b412df462a8eed8a4bd5e4ed6bf13c0c0271cec5fed97ff08bf9a0bf922308"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libxtensa.a",
+      "sha256": "42eda0b774a63e71e4b3b4ea983aa2a45374779eae270786272d93cfc30f1293"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_common.a",
+      "sha256": "aa3b7a5f964bc7c7bfae623e64b15b695db268dd704b1fa7f967dad519f67b5f"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_timer.a",
+      "sha256": "b09bd4231f011c0dc6f09900aa05f6df48f237d34b78965c746f777f5e9fc7bc"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/dio_qspi/libfreertos.a",
+      "sha256": "258c4cc7c1d878cfb2a0a5a76344e4b4e8db326da95b4471f99430c8557c82f8"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libnewlib.a",
+      "sha256": "dbac7546c93c387a82f3a83cf6985468ad0c26177c391251bde37dac7725511f"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libcxx.a",
+      "sha256": "295951e87b7152a7364d45f5435ac24408a80dbe32fedf326e97edda8fc60412"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libapp_trace.a",
+      "sha256": "c1e33edb42a33bf9b8951c6de2e47863648c4674748ccf8ec18913b5caf765c9"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libnghttp.a",
+      "sha256": "36d44ae847089dbe4d34c65c03c716339c21a6f4ea1bda92453e4d14abeb6553"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp-tls.a",
+      "sha256": "6d2dd94cc146ab8a1ac69dfbda847ab18d016c02dd68ae705aa9dbf40ed656cb"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libtcp_transport.a",
+      "sha256": "6fa6838f8970314726ae00f3b03502a6a20c0233c0c0a50358585e6d420fe27f"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_http_client.a",
+      "sha256": "c7d745a8e184d49744e691f77e23915b401285f901a9db0f7abfe84867e151e1"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_http_server.a",
+      "sha256": "863d6ce6aaac626c15dfcdac61a3e49edd972c869a67dd87267b26b0827ca1ef"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_https_ota.a",
+      "sha256": "7fe8a6201f48e8b1cc65ce7e619e9bce2b060194169d199ec61640e8a260c9cc"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libsdmmc.a",
+      "sha256": "3d931638849913b5db617128bd8f8c3b48f938bb17e7ddea7802670065111099"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_serial_slave_link.a",
+      "sha256": "17d103316eea8833ee54ed165918a93059b3b846010089a8e1a0dde1d9f221fc"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libulp.a",
+      "sha256": "38dccce6d6002008cc5f7bc40399a470f2f0a9f5a0e8eb9699b5f92e616262f8"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libmbedtls_2.a",
+      "sha256": "9a580d2ff7c885e1bf59479a14422e3d10a485ae9083acb5db943df714c0ac35"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libmbedcrypto.a",
+      "sha256": "abdaf759ee17aa697468427b55a86c6c0082ac4cdeb643a63d8b3ac2df324633"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libmbedx509.a",
+      "sha256": "3d56277224b066118b6c48a973ae18fdf8078448bf54b482ac5557699e52f223"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libcoexist.a",
+      "sha256": "0c61713a461511973e0d4270bcf6c75587fb5da361f0636c8346c960516ef05a"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libcore.a",
+      "sha256": "193092d7be420934e1a865fccfa50f223e6829cd0f47ebbc6b0d4940c7bfb981"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libespnow.a",
+      "sha256": "777d201cccc11571dee48956ed74efe70593d1e6f7024b2c3411f967d82da99c"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libmesh.a",
+      "sha256": "48a17163c2234af955f7d93f21ad219baf11c1353ecb41ca36323db34e3164a6"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libnet80211.a",
+      "sha256": "6aae206c85e9009a24cd1f28ce535e2a2d578d9687fe2dc77d4697d45ebc8d0f"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libpp.a",
+      "sha256": "369fa64aefd5d147062fd11288f3933b192dc5d9adfbefcafdd94ae9ac9de32e"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libsmartconfig.a",
+      "sha256": "abd9da8b00c3440452c0386f3cee1a16886d9ece3bbecc7cf7e8eea2b94a355c"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libwapi.a",
+      "sha256": "a4503f69700c00d17303334ec3ea786dc289f3c3f0bd5af707f4952728e56af7"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_ringbuf.a",
+      "sha256": "71dedf0f14aa64031c973b73279a88f9c4ec83ccfef331fe01e3532183cafc8c"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libefuse.a",
+      "sha256": "c65c8266bfa4170e534f9e3a9c744566f09f1f8e71da6bdf60ce9488be5a1ff2"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_ipc.a",
+      "sha256": "2bdbbe5e2669143738b2bbd89203eda25476960b5d4f6ce15c512513ae36fcc5"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libdriver.a",
+      "sha256": "b8ab992d477263dba3306c057af7cb08f2808a22bc6aeec668c3a0d20e189773"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_pm.a",
+      "sha256": "60529aeaf1cd94b41983383ceec240d1f43256f86faf8d9357f9e7d6050d9191"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libmbedtls.a",
+      "sha256": "a0f331245feb5cf4fe8d9f99b03d34d64f10e38d8a8d680e35b34ec82aa3cf9e"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libapp_update.a",
+      "sha256": "63b0e765f044b9c4f58e8b4c5643daa902bb243210747e8b1df88c67c4520f9d"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/dio_qspi/libbootloader_support.a",
+      "sha256": "569a073995d954de64877037de9f211c9f711d3bbe4755b316f8bcf6aab3fc6d"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/dio_qspi/libspi_flash.a",
+      "sha256": "4c77def03da5246cf4033d50d27ad585ce6202e1b555b1959b800b470db2957a"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libnvs_flash.a",
+      "sha256": "f4163a6e3bb66867d06c5e7f33226f1941f123b77f358cc02e30021b1a2bf983"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libpthread.a",
+      "sha256": "c99c47275fdf44c290e154b83b16cc0a62427a82d2875409e0eafe2945088ab1"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_gdbstub.a",
+      "sha256": "fa1ebc107e6cbd645e8c0af361cbc2c023f2bacf431eaec50baad5fe5ca23329"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libespcoredump.a",
+      "sha256": "8f8b9e9d1e7853232b113cff78c0e62f8939fc4026abd190512134d985695392"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_phy.a",
+      "sha256": "b63a6ce02ad6490c3351964f2d901c2d468f3865a7d64187a287ae66eba7b3e1"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/dio_qspi/libesp_system.a",
+      "sha256": "2a58caf364f9417c0c81ed0509fc21b3db4a23b6bd75940937de8d10dc8d048a"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_rom.a",
+      "sha256": "fd3ad8b4552687a2722288fdf8069e43ab01440196dbf3cd6c77cb994be2fbd6"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libhal.a",
+      "sha256": "ba8f1f141062b0b567029d0bf21ed4981426870f8ae2d33ba1bfd91d32bf5fc7"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libvfs.a",
+      "sha256": "b70865ab418f4f4cc516e234e0011e975164f70b3282df197fd325b061308ed9"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_eth.a",
+      "sha256": "ae4966a227553730bd9ab1bf19bfc5179aa1c13ae09374670c2b831215d9b3d1"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libtcpip_adapter.a",
+      "sha256": "624b198973b01d0df08d758fd1911ab221f006650f40e46c955c8e394fa2c09a"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_netif.a",
+      "sha256": "0d67fa2f45582ae11364fce8237146c9db9ead20cf5bf19cb15cd47d93a9c4de"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_event.a",
+      "sha256": "32b0bdae4f59c6f09fab85c221cd459b4a44567ca4ad753807f9f7172eac70b2"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libwpa_supplicant.a",
+      "sha256": "fdef973bbfa85c926c5a8266c34cfe0f4aab83d6a835522b24356afe31f52b31"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_wifi.a",
+      "sha256": "cb06edb694b149bed9b9691be7942281549868e5e59624036da4ccaeb7d72175"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libconsole.a",
+      "sha256": "e3382f9489c8f926e112edd12e945d50e0b25d3279dbe9dd41cdcd4b9d72868e"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/liblwip.a",
+      "sha256": "8d9f1c6ef5abcf086759e3032938ef8df2c06125c0735242a0a079d277ef593d"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/liblog.a",
+      "sha256": "6ebbc908c98f6dca8a03533e95877d217b21a8a7777bfe0cded98dc228f4a2fc"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libheap.a",
+      "sha256": "8108f23266178230dc27c03ac62b538a990a2a90d638503e3a1f3c482ea41513"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libsoc.a",
+      "sha256": "a484ab659effaaecbd5fe75d20d4ef293e1a54de5034f10add071d597c7fae45"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/dio_qspi/libesp_hw_support.a",
+      "sha256": "b9b412df462a8eed8a4bd5e4ed6bf13c0c0271cec5fed97ff08bf9a0bf922308"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libxtensa.a",
+      "sha256": "42eda0b774a63e71e4b3b4ea983aa2a45374779eae270786272d93cfc30f1293"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_common.a",
+      "sha256": "aa3b7a5f964bc7c7bfae623e64b15b695db268dd704b1fa7f967dad519f67b5f"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_timer.a",
+      "sha256": "b09bd4231f011c0dc6f09900aa05f6df48f237d34b78965c746f777f5e9fc7bc"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/dio_qspi/libfreertos.a",
+      "sha256": "258c4cc7c1d878cfb2a0a5a76344e4b4e8db326da95b4471f99430c8557c82f8"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libnewlib.a",
+      "sha256": "dbac7546c93c387a82f3a83cf6985468ad0c26177c391251bde37dac7725511f"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libcxx.a",
+      "sha256": "295951e87b7152a7364d45f5435ac24408a80dbe32fedf326e97edda8fc60412"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libapp_trace.a",
+      "sha256": "c1e33edb42a33bf9b8951c6de2e47863648c4674748ccf8ec18913b5caf765c9"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libnghttp.a",
+      "sha256": "36d44ae847089dbe4d34c65c03c716339c21a6f4ea1bda92453e4d14abeb6553"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp-tls.a",
+      "sha256": "6d2dd94cc146ab8a1ac69dfbda847ab18d016c02dd68ae705aa9dbf40ed656cb"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libtcp_transport.a",
+      "sha256": "6fa6838f8970314726ae00f3b03502a6a20c0233c0c0a50358585e6d420fe27f"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_http_client.a",
+      "sha256": "c7d745a8e184d49744e691f77e23915b401285f901a9db0f7abfe84867e151e1"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_http_server.a",
+      "sha256": "863d6ce6aaac626c15dfcdac61a3e49edd972c869a67dd87267b26b0827ca1ef"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_https_ota.a",
+      "sha256": "7fe8a6201f48e8b1cc65ce7e619e9bce2b060194169d199ec61640e8a260c9cc"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libsdmmc.a",
+      "sha256": "3d931638849913b5db617128bd8f8c3b48f938bb17e7ddea7802670065111099"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_serial_slave_link.a",
+      "sha256": "17d103316eea8833ee54ed165918a93059b3b846010089a8e1a0dde1d9f221fc"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libulp.a",
+      "sha256": "38dccce6d6002008cc5f7bc40399a470f2f0a9f5a0e8eb9699b5f92e616262f8"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libmbedtls_2.a",
+      "sha256": "9a580d2ff7c885e1bf59479a14422e3d10a485ae9083acb5db943df714c0ac35"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libmbedcrypto.a",
+      "sha256": "abdaf759ee17aa697468427b55a86c6c0082ac4cdeb643a63d8b3ac2df324633"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libmbedx509.a",
+      "sha256": "3d56277224b066118b6c48a973ae18fdf8078448bf54b482ac5557699e52f223"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libcoexist.a",
+      "sha256": "0c61713a461511973e0d4270bcf6c75587fb5da361f0636c8346c960516ef05a"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libcore.a",
+      "sha256": "193092d7be420934e1a865fccfa50f223e6829cd0f47ebbc6b0d4940c7bfb981"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libespnow.a",
+      "sha256": "777d201cccc11571dee48956ed74efe70593d1e6f7024b2c3411f967d82da99c"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libmesh.a",
+      "sha256": "48a17163c2234af955f7d93f21ad219baf11c1353ecb41ca36323db34e3164a6"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libnet80211.a",
+      "sha256": "6aae206c85e9009a24cd1f28ce535e2a2d578d9687fe2dc77d4697d45ebc8d0f"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libpp.a",
+      "sha256": "369fa64aefd5d147062fd11288f3933b192dc5d9adfbefcafdd94ae9ac9de32e"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libsmartconfig.a",
+      "sha256": "abd9da8b00c3440452c0386f3cee1a16886d9ece3bbecc7cf7e8eea2b94a355c"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libwapi.a",
+      "sha256": "a4503f69700c00d17303334ec3ea786dc289f3c3f0bd5af707f4952728e56af7"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_ringbuf.a",
+      "sha256": "71dedf0f14aa64031c973b73279a88f9c4ec83ccfef331fe01e3532183cafc8c"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libefuse.a",
+      "sha256": "c65c8266bfa4170e534f9e3a9c744566f09f1f8e71da6bdf60ce9488be5a1ff2"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_ipc.a",
+      "sha256": "2bdbbe5e2669143738b2bbd89203eda25476960b5d4f6ce15c512513ae36fcc5"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libdriver.a",
+      "sha256": "b8ab992d477263dba3306c057af7cb08f2808a22bc6aeec668c3a0d20e189773"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_pm.a",
+      "sha256": "60529aeaf1cd94b41983383ceec240d1f43256f86faf8d9357f9e7d6050d9191"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libmbedtls.a",
+      "sha256": "a0f331245feb5cf4fe8d9f99b03d34d64f10e38d8a8d680e35b34ec82aa3cf9e"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libapp_update.a",
+      "sha256": "63b0e765f044b9c4f58e8b4c5643daa902bb243210747e8b1df88c67c4520f9d"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/dio_qspi/libbootloader_support.a",
+      "sha256": "569a073995d954de64877037de9f211c9f711d3bbe4755b316f8bcf6aab3fc6d"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/dio_qspi/libspi_flash.a",
+      "sha256": "4c77def03da5246cf4033d50d27ad585ce6202e1b555b1959b800b470db2957a"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libnvs_flash.a",
+      "sha256": "f4163a6e3bb66867d06c5e7f33226f1941f123b77f358cc02e30021b1a2bf983"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libpthread.a",
+      "sha256": "c99c47275fdf44c290e154b83b16cc0a62427a82d2875409e0eafe2945088ab1"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_gdbstub.a",
+      "sha256": "fa1ebc107e6cbd645e8c0af361cbc2c023f2bacf431eaec50baad5fe5ca23329"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libespcoredump.a",
+      "sha256": "8f8b9e9d1e7853232b113cff78c0e62f8939fc4026abd190512134d985695392"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_phy.a",
+      "sha256": "b63a6ce02ad6490c3351964f2d901c2d468f3865a7d64187a287ae66eba7b3e1"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/dio_qspi/libesp_system.a",
+      "sha256": "2a58caf364f9417c0c81ed0509fc21b3db4a23b6bd75940937de8d10dc8d048a"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_rom.a",
+      "sha256": "fd3ad8b4552687a2722288fdf8069e43ab01440196dbf3cd6c77cb994be2fbd6"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libhal.a",
+      "sha256": "ba8f1f141062b0b567029d0bf21ed4981426870f8ae2d33ba1bfd91d32bf5fc7"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libvfs.a",
+      "sha256": "b70865ab418f4f4cc516e234e0011e975164f70b3282df197fd325b061308ed9"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_eth.a",
+      "sha256": "ae4966a227553730bd9ab1bf19bfc5179aa1c13ae09374670c2b831215d9b3d1"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libtcpip_adapter.a",
+      "sha256": "624b198973b01d0df08d758fd1911ab221f006650f40e46c955c8e394fa2c09a"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_netif.a",
+      "sha256": "0d67fa2f45582ae11364fce8237146c9db9ead20cf5bf19cb15cd47d93a9c4de"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_event.a",
+      "sha256": "32b0bdae4f59c6f09fab85c221cd459b4a44567ca4ad753807f9f7172eac70b2"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libwpa_supplicant.a",
+      "sha256": "fdef973bbfa85c926c5a8266c34cfe0f4aab83d6a835522b24356afe31f52b31"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_wifi.a",
+      "sha256": "cb06edb694b149bed9b9691be7942281549868e5e59624036da4ccaeb7d72175"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libconsole.a",
+      "sha256": "e3382f9489c8f926e112edd12e945d50e0b25d3279dbe9dd41cdcd4b9d72868e"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/liblwip.a",
+      "sha256": "8d9f1c6ef5abcf086759e3032938ef8df2c06125c0735242a0a079d277ef593d"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/liblog.a",
+      "sha256": "6ebbc908c98f6dca8a03533e95877d217b21a8a7777bfe0cded98dc228f4a2fc"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libheap.a",
+      "sha256": "8108f23266178230dc27c03ac62b538a990a2a90d638503e3a1f3c482ea41513"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libsoc.a",
+      "sha256": "a484ab659effaaecbd5fe75d20d4ef293e1a54de5034f10add071d597c7fae45"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/dio_qspi/libesp_hw_support.a",
+      "sha256": "b9b412df462a8eed8a4bd5e4ed6bf13c0c0271cec5fed97ff08bf9a0bf922308"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libxtensa.a",
+      "sha256": "42eda0b774a63e71e4b3b4ea983aa2a45374779eae270786272d93cfc30f1293"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_common.a",
+      "sha256": "aa3b7a5f964bc7c7bfae623e64b15b695db268dd704b1fa7f967dad519f67b5f"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_timer.a",
+      "sha256": "b09bd4231f011c0dc6f09900aa05f6df48f237d34b78965c746f777f5e9fc7bc"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/dio_qspi/libfreertos.a",
+      "sha256": "258c4cc7c1d878cfb2a0a5a76344e4b4e8db326da95b4471f99430c8557c82f8"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libnewlib.a",
+      "sha256": "dbac7546c93c387a82f3a83cf6985468ad0c26177c391251bde37dac7725511f"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libcxx.a",
+      "sha256": "295951e87b7152a7364d45f5435ac24408a80dbe32fedf326e97edda8fc60412"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libapp_trace.a",
+      "sha256": "c1e33edb42a33bf9b8951c6de2e47863648c4674748ccf8ec18913b5caf765c9"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libnghttp.a",
+      "sha256": "36d44ae847089dbe4d34c65c03c716339c21a6f4ea1bda92453e4d14abeb6553"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp-tls.a",
+      "sha256": "6d2dd94cc146ab8a1ac69dfbda847ab18d016c02dd68ae705aa9dbf40ed656cb"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libtcp_transport.a",
+      "sha256": "6fa6838f8970314726ae00f3b03502a6a20c0233c0c0a50358585e6d420fe27f"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_http_client.a",
+      "sha256": "c7d745a8e184d49744e691f77e23915b401285f901a9db0f7abfe84867e151e1"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_http_server.a",
+      "sha256": "863d6ce6aaac626c15dfcdac61a3e49edd972c869a67dd87267b26b0827ca1ef"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_https_ota.a",
+      "sha256": "7fe8a6201f48e8b1cc65ce7e619e9bce2b060194169d199ec61640e8a260c9cc"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libsdmmc.a",
+      "sha256": "3d931638849913b5db617128bd8f8c3b48f938bb17e7ddea7802670065111099"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_serial_slave_link.a",
+      "sha256": "17d103316eea8833ee54ed165918a93059b3b846010089a8e1a0dde1d9f221fc"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libulp.a",
+      "sha256": "38dccce6d6002008cc5f7bc40399a470f2f0a9f5a0e8eb9699b5f92e616262f8"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libmbedtls_2.a",
+      "sha256": "9a580d2ff7c885e1bf59479a14422e3d10a485ae9083acb5db943df714c0ac35"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libmbedcrypto.a",
+      "sha256": "abdaf759ee17aa697468427b55a86c6c0082ac4cdeb643a63d8b3ac2df324633"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libmbedx509.a",
+      "sha256": "3d56277224b066118b6c48a973ae18fdf8078448bf54b482ac5557699e52f223"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libcoexist.a",
+      "sha256": "0c61713a461511973e0d4270bcf6c75587fb5da361f0636c8346c960516ef05a"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libcore.a",
+      "sha256": "193092d7be420934e1a865fccfa50f223e6829cd0f47ebbc6b0d4940c7bfb981"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libespnow.a",
+      "sha256": "777d201cccc11571dee48956ed74efe70593d1e6f7024b2c3411f967d82da99c"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libmesh.a",
+      "sha256": "48a17163c2234af955f7d93f21ad219baf11c1353ecb41ca36323db34e3164a6"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libnet80211.a",
+      "sha256": "6aae206c85e9009a24cd1f28ce535e2a2d578d9687fe2dc77d4697d45ebc8d0f"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libpp.a",
+      "sha256": "369fa64aefd5d147062fd11288f3933b192dc5d9adfbefcafdd94ae9ac9de32e"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libsmartconfig.a",
+      "sha256": "abd9da8b00c3440452c0386f3cee1a16886d9ece3bbecc7cf7e8eea2b94a355c"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libwapi.a",
+      "sha256": "a4503f69700c00d17303334ec3ea786dc289f3c3f0bd5af707f4952728e56af7"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_ringbuf.a",
+      "sha256": "71dedf0f14aa64031c973b73279a88f9c4ec83ccfef331fe01e3532183cafc8c"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libefuse.a",
+      "sha256": "c65c8266bfa4170e534f9e3a9c744566f09f1f8e71da6bdf60ce9488be5a1ff2"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_ipc.a",
+      "sha256": "2bdbbe5e2669143738b2bbd89203eda25476960b5d4f6ce15c512513ae36fcc5"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libdriver.a",
+      "sha256": "b8ab992d477263dba3306c057af7cb08f2808a22bc6aeec668c3a0d20e189773"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_pm.a",
+      "sha256": "60529aeaf1cd94b41983383ceec240d1f43256f86faf8d9357f9e7d6050d9191"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libmbedtls.a",
+      "sha256": "a0f331245feb5cf4fe8d9f99b03d34d64f10e38d8a8d680e35b34ec82aa3cf9e"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libapp_update.a",
+      "sha256": "63b0e765f044b9c4f58e8b4c5643daa902bb243210747e8b1df88c67c4520f9d"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/dio_qspi/libbootloader_support.a",
+      "sha256": "569a073995d954de64877037de9f211c9f711d3bbe4755b316f8bcf6aab3fc6d"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/dio_qspi/libspi_flash.a",
+      "sha256": "4c77def03da5246cf4033d50d27ad585ce6202e1b555b1959b800b470db2957a"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libnvs_flash.a",
+      "sha256": "f4163a6e3bb66867d06c5e7f33226f1941f123b77f358cc02e30021b1a2bf983"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libpthread.a",
+      "sha256": "c99c47275fdf44c290e154b83b16cc0a62427a82d2875409e0eafe2945088ab1"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_gdbstub.a",
+      "sha256": "fa1ebc107e6cbd645e8c0af361cbc2c023f2bacf431eaec50baad5fe5ca23329"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libespcoredump.a",
+      "sha256": "8f8b9e9d1e7853232b113cff78c0e62f8939fc4026abd190512134d985695392"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_phy.a",
+      "sha256": "b63a6ce02ad6490c3351964f2d901c2d468f3865a7d64187a287ae66eba7b3e1"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/dio_qspi/libesp_system.a",
+      "sha256": "2a58caf364f9417c0c81ed0509fc21b3db4a23b6bd75940937de8d10dc8d048a"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_rom.a",
+      "sha256": "fd3ad8b4552687a2722288fdf8069e43ab01440196dbf3cd6c77cb994be2fbd6"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libhal.a",
+      "sha256": "ba8f1f141062b0b567029d0bf21ed4981426870f8ae2d33ba1bfd91d32bf5fc7"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libvfs.a",
+      "sha256": "b70865ab418f4f4cc516e234e0011e975164f70b3282df197fd325b061308ed9"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_eth.a",
+      "sha256": "ae4966a227553730bd9ab1bf19bfc5179aa1c13ae09374670c2b831215d9b3d1"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libtcpip_adapter.a",
+      "sha256": "624b198973b01d0df08d758fd1911ab221f006650f40e46c955c8e394fa2c09a"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_netif.a",
+      "sha256": "0d67fa2f45582ae11364fce8237146c9db9ead20cf5bf19cb15cd47d93a9c4de"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_event.a",
+      "sha256": "32b0bdae4f59c6f09fab85c221cd459b4a44567ca4ad753807f9f7172eac70b2"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libwpa_supplicant.a",
+      "sha256": "fdef973bbfa85c926c5a8266c34cfe0f4aab83d6a835522b24356afe31f52b31"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_wifi.a",
+      "sha256": "cb06edb694b149bed9b9691be7942281549868e5e59624036da4ccaeb7d72175"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libconsole.a",
+      "sha256": "e3382f9489c8f926e112edd12e945d50e0b25d3279dbe9dd41cdcd4b9d72868e"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/liblwip.a",
+      "sha256": "8d9f1c6ef5abcf086759e3032938ef8df2c06125c0735242a0a079d277ef593d"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/liblog.a",
+      "sha256": "6ebbc908c98f6dca8a03533e95877d217b21a8a7777bfe0cded98dc228f4a2fc"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libheap.a",
+      "sha256": "8108f23266178230dc27c03ac62b538a990a2a90d638503e3a1f3c482ea41513"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libsoc.a",
+      "sha256": "a484ab659effaaecbd5fe75d20d4ef293e1a54de5034f10add071d597c7fae45"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/dio_qspi/libesp_hw_support.a",
+      "sha256": "b9b412df462a8eed8a4bd5e4ed6bf13c0c0271cec5fed97ff08bf9a0bf922308"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libxtensa.a",
+      "sha256": "42eda0b774a63e71e4b3b4ea983aa2a45374779eae270786272d93cfc30f1293"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_common.a",
+      "sha256": "aa3b7a5f964bc7c7bfae623e64b15b695db268dd704b1fa7f967dad519f67b5f"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_timer.a",
+      "sha256": "b09bd4231f011c0dc6f09900aa05f6df48f237d34b78965c746f777f5e9fc7bc"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/dio_qspi/libfreertos.a",
+      "sha256": "258c4cc7c1d878cfb2a0a5a76344e4b4e8db326da95b4471f99430c8557c82f8"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libnewlib.a",
+      "sha256": "dbac7546c93c387a82f3a83cf6985468ad0c26177c391251bde37dac7725511f"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libcxx.a",
+      "sha256": "295951e87b7152a7364d45f5435ac24408a80dbe32fedf326e97edda8fc60412"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libapp_trace.a",
+      "sha256": "c1e33edb42a33bf9b8951c6de2e47863648c4674748ccf8ec18913b5caf765c9"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libnghttp.a",
+      "sha256": "36d44ae847089dbe4d34c65c03c716339c21a6f4ea1bda92453e4d14abeb6553"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp-tls.a",
+      "sha256": "6d2dd94cc146ab8a1ac69dfbda847ab18d016c02dd68ae705aa9dbf40ed656cb"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libtcp_transport.a",
+      "sha256": "6fa6838f8970314726ae00f3b03502a6a20c0233c0c0a50358585e6d420fe27f"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_http_client.a",
+      "sha256": "c7d745a8e184d49744e691f77e23915b401285f901a9db0f7abfe84867e151e1"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_http_server.a",
+      "sha256": "863d6ce6aaac626c15dfcdac61a3e49edd972c869a67dd87267b26b0827ca1ef"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_https_ota.a",
+      "sha256": "7fe8a6201f48e8b1cc65ce7e619e9bce2b060194169d199ec61640e8a260c9cc"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libsdmmc.a",
+      "sha256": "3d931638849913b5db617128bd8f8c3b48f938bb17e7ddea7802670065111099"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_serial_slave_link.a",
+      "sha256": "17d103316eea8833ee54ed165918a93059b3b846010089a8e1a0dde1d9f221fc"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libulp.a",
+      "sha256": "38dccce6d6002008cc5f7bc40399a470f2f0a9f5a0e8eb9699b5f92e616262f8"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libmbedtls_2.a",
+      "sha256": "9a580d2ff7c885e1bf59479a14422e3d10a485ae9083acb5db943df714c0ac35"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libmbedcrypto.a",
+      "sha256": "abdaf759ee17aa697468427b55a86c6c0082ac4cdeb643a63d8b3ac2df324633"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libmbedx509.a",
+      "sha256": "3d56277224b066118b6c48a973ae18fdf8078448bf54b482ac5557699e52f223"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libcoexist.a",
+      "sha256": "0c61713a461511973e0d4270bcf6c75587fb5da361f0636c8346c960516ef05a"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libcore.a",
+      "sha256": "193092d7be420934e1a865fccfa50f223e6829cd0f47ebbc6b0d4940c7bfb981"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libespnow.a",
+      "sha256": "777d201cccc11571dee48956ed74efe70593d1e6f7024b2c3411f967d82da99c"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libmesh.a",
+      "sha256": "48a17163c2234af955f7d93f21ad219baf11c1353ecb41ca36323db34e3164a6"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libnet80211.a",
+      "sha256": "6aae206c85e9009a24cd1f28ce535e2a2d578d9687fe2dc77d4697d45ebc8d0f"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libpp.a",
+      "sha256": "369fa64aefd5d147062fd11288f3933b192dc5d9adfbefcafdd94ae9ac9de32e"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libsmartconfig.a",
+      "sha256": "abd9da8b00c3440452c0386f3cee1a16886d9ece3bbecc7cf7e8eea2b94a355c"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libwapi.a",
+      "sha256": "a4503f69700c00d17303334ec3ea786dc289f3c3f0bd5af707f4952728e56af7"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_ringbuf.a",
+      "sha256": "71dedf0f14aa64031c973b73279a88f9c4ec83ccfef331fe01e3532183cafc8c"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libefuse.a",
+      "sha256": "c65c8266bfa4170e534f9e3a9c744566f09f1f8e71da6bdf60ce9488be5a1ff2"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_ipc.a",
+      "sha256": "2bdbbe5e2669143738b2bbd89203eda25476960b5d4f6ce15c512513ae36fcc5"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libdriver.a",
+      "sha256": "b8ab992d477263dba3306c057af7cb08f2808a22bc6aeec668c3a0d20e189773"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_pm.a",
+      "sha256": "60529aeaf1cd94b41983383ceec240d1f43256f86faf8d9357f9e7d6050d9191"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libmbedtls.a",
+      "sha256": "a0f331245feb5cf4fe8d9f99b03d34d64f10e38d8a8d680e35b34ec82aa3cf9e"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libapp_update.a",
+      "sha256": "63b0e765f044b9c4f58e8b4c5643daa902bb243210747e8b1df88c67c4520f9d"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/dio_qspi/libbootloader_support.a",
+      "sha256": "569a073995d954de64877037de9f211c9f711d3bbe4755b316f8bcf6aab3fc6d"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/dio_qspi/libspi_flash.a",
+      "sha256": "4c77def03da5246cf4033d50d27ad585ce6202e1b555b1959b800b470db2957a"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libnvs_flash.a",
+      "sha256": "f4163a6e3bb66867d06c5e7f33226f1941f123b77f358cc02e30021b1a2bf983"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libpthread.a",
+      "sha256": "c99c47275fdf44c290e154b83b16cc0a62427a82d2875409e0eafe2945088ab1"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_gdbstub.a",
+      "sha256": "fa1ebc107e6cbd645e8c0af361cbc2c023f2bacf431eaec50baad5fe5ca23329"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libespcoredump.a",
+      "sha256": "8f8b9e9d1e7853232b113cff78c0e62f8939fc4026abd190512134d985695392"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_phy.a",
+      "sha256": "b63a6ce02ad6490c3351964f2d901c2d468f3865a7d64187a287ae66eba7b3e1"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/dio_qspi/libesp_system.a",
+      "sha256": "2a58caf364f9417c0c81ed0509fc21b3db4a23b6bd75940937de8d10dc8d048a"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_rom.a",
+      "sha256": "fd3ad8b4552687a2722288fdf8069e43ab01440196dbf3cd6c77cb994be2fbd6"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libhal.a",
+      "sha256": "ba8f1f141062b0b567029d0bf21ed4981426870f8ae2d33ba1bfd91d32bf5fc7"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libvfs.a",
+      "sha256": "b70865ab418f4f4cc516e234e0011e975164f70b3282df197fd325b061308ed9"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_eth.a",
+      "sha256": "ae4966a227553730bd9ab1bf19bfc5179aa1c13ae09374670c2b831215d9b3d1"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libtcpip_adapter.a",
+      "sha256": "624b198973b01d0df08d758fd1911ab221f006650f40e46c955c8e394fa2c09a"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_netif.a",
+      "sha256": "0d67fa2f45582ae11364fce8237146c9db9ead20cf5bf19cb15cd47d93a9c4de"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_event.a",
+      "sha256": "32b0bdae4f59c6f09fab85c221cd459b4a44567ca4ad753807f9f7172eac70b2"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libwpa_supplicant.a",
+      "sha256": "fdef973bbfa85c926c5a8266c34cfe0f4aab83d6a835522b24356afe31f52b31"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_wifi.a",
+      "sha256": "cb06edb694b149bed9b9691be7942281549868e5e59624036da4ccaeb7d72175"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libconsole.a",
+      "sha256": "e3382f9489c8f926e112edd12e945d50e0b25d3279dbe9dd41cdcd4b9d72868e"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/liblwip.a",
+      "sha256": "8d9f1c6ef5abcf086759e3032938ef8df2c06125c0735242a0a079d277ef593d"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/liblog.a",
+      "sha256": "6ebbc908c98f6dca8a03533e95877d217b21a8a7777bfe0cded98dc228f4a2fc"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libheap.a",
+      "sha256": "8108f23266178230dc27c03ac62b538a990a2a90d638503e3a1f3c482ea41513"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libsoc.a",
+      "sha256": "a484ab659effaaecbd5fe75d20d4ef293e1a54de5034f10add071d597c7fae45"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/dio_qspi/libesp_hw_support.a",
+      "sha256": "b9b412df462a8eed8a4bd5e4ed6bf13c0c0271cec5fed97ff08bf9a0bf922308"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libxtensa.a",
+      "sha256": "42eda0b774a63e71e4b3b4ea983aa2a45374779eae270786272d93cfc30f1293"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_common.a",
+      "sha256": "aa3b7a5f964bc7c7bfae623e64b15b695db268dd704b1fa7f967dad519f67b5f"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_timer.a",
+      "sha256": "b09bd4231f011c0dc6f09900aa05f6df48f237d34b78965c746f777f5e9fc7bc"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/dio_qspi/libfreertos.a",
+      "sha256": "258c4cc7c1d878cfb2a0a5a76344e4b4e8db326da95b4471f99430c8557c82f8"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libnewlib.a",
+      "sha256": "dbac7546c93c387a82f3a83cf6985468ad0c26177c391251bde37dac7725511f"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libcxx.a",
+      "sha256": "295951e87b7152a7364d45f5435ac24408a80dbe32fedf326e97edda8fc60412"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libapp_trace.a",
+      "sha256": "c1e33edb42a33bf9b8951c6de2e47863648c4674748ccf8ec18913b5caf765c9"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libnghttp.a",
+      "sha256": "36d44ae847089dbe4d34c65c03c716339c21a6f4ea1bda92453e4d14abeb6553"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp-tls.a",
+      "sha256": "6d2dd94cc146ab8a1ac69dfbda847ab18d016c02dd68ae705aa9dbf40ed656cb"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libtcp_transport.a",
+      "sha256": "6fa6838f8970314726ae00f3b03502a6a20c0233c0c0a50358585e6d420fe27f"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_http_client.a",
+      "sha256": "c7d745a8e184d49744e691f77e23915b401285f901a9db0f7abfe84867e151e1"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_http_server.a",
+      "sha256": "863d6ce6aaac626c15dfcdac61a3e49edd972c869a67dd87267b26b0827ca1ef"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_https_ota.a",
+      "sha256": "7fe8a6201f48e8b1cc65ce7e619e9bce2b060194169d199ec61640e8a260c9cc"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libsdmmc.a",
+      "sha256": "3d931638849913b5db617128bd8f8c3b48f938bb17e7ddea7802670065111099"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_serial_slave_link.a",
+      "sha256": "17d103316eea8833ee54ed165918a93059b3b846010089a8e1a0dde1d9f221fc"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libulp.a",
+      "sha256": "38dccce6d6002008cc5f7bc40399a470f2f0a9f5a0e8eb9699b5f92e616262f8"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libmbedtls_2.a",
+      "sha256": "9a580d2ff7c885e1bf59479a14422e3d10a485ae9083acb5db943df714c0ac35"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libmbedcrypto.a",
+      "sha256": "abdaf759ee17aa697468427b55a86c6c0082ac4cdeb643a63d8b3ac2df324633"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libmbedx509.a",
+      "sha256": "3d56277224b066118b6c48a973ae18fdf8078448bf54b482ac5557699e52f223"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libcoexist.a",
+      "sha256": "0c61713a461511973e0d4270bcf6c75587fb5da361f0636c8346c960516ef05a"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libcore.a",
+      "sha256": "193092d7be420934e1a865fccfa50f223e6829cd0f47ebbc6b0d4940c7bfb981"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libespnow.a",
+      "sha256": "777d201cccc11571dee48956ed74efe70593d1e6f7024b2c3411f967d82da99c"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libmesh.a",
+      "sha256": "48a17163c2234af955f7d93f21ad219baf11c1353ecb41ca36323db34e3164a6"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libnet80211.a",
+      "sha256": "6aae206c85e9009a24cd1f28ce535e2a2d578d9687fe2dc77d4697d45ebc8d0f"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libpp.a",
+      "sha256": "369fa64aefd5d147062fd11288f3933b192dc5d9adfbefcafdd94ae9ac9de32e"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libsmartconfig.a",
+      "sha256": "abd9da8b00c3440452c0386f3cee1a16886d9ece3bbecc7cf7e8eea2b94a355c"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libwapi.a",
+      "sha256": "a4503f69700c00d17303334ec3ea786dc289f3c3f0bd5af707f4952728e56af7"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_ringbuf.a",
+      "sha256": "71dedf0f14aa64031c973b73279a88f9c4ec83ccfef331fe01e3532183cafc8c"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libefuse.a",
+      "sha256": "c65c8266bfa4170e534f9e3a9c744566f09f1f8e71da6bdf60ce9488be5a1ff2"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_ipc.a",
+      "sha256": "2bdbbe5e2669143738b2bbd89203eda25476960b5d4f6ce15c512513ae36fcc5"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libdriver.a",
+      "sha256": "b8ab992d477263dba3306c057af7cb08f2808a22bc6aeec668c3a0d20e189773"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_pm.a",
+      "sha256": "60529aeaf1cd94b41983383ceec240d1f43256f86faf8d9357f9e7d6050d9191"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libmbedtls.a",
+      "sha256": "a0f331245feb5cf4fe8d9f99b03d34d64f10e38d8a8d680e35b34ec82aa3cf9e"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libapp_update.a",
+      "sha256": "63b0e765f044b9c4f58e8b4c5643daa902bb243210747e8b1df88c67c4520f9d"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/dio_qspi/libbootloader_support.a",
+      "sha256": "569a073995d954de64877037de9f211c9f711d3bbe4755b316f8bcf6aab3fc6d"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/dio_qspi/libspi_flash.a",
+      "sha256": "4c77def03da5246cf4033d50d27ad585ce6202e1b555b1959b800b470db2957a"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libnvs_flash.a",
+      "sha256": "f4163a6e3bb66867d06c5e7f33226f1941f123b77f358cc02e30021b1a2bf983"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libpthread.a",
+      "sha256": "c99c47275fdf44c290e154b83b16cc0a62427a82d2875409e0eafe2945088ab1"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_gdbstub.a",
+      "sha256": "fa1ebc107e6cbd645e8c0af361cbc2c023f2bacf431eaec50baad5fe5ca23329"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libespcoredump.a",
+      "sha256": "8f8b9e9d1e7853232b113cff78c0e62f8939fc4026abd190512134d985695392"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_phy.a",
+      "sha256": "b63a6ce02ad6490c3351964f2d901c2d468f3865a7d64187a287ae66eba7b3e1"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/dio_qspi/libesp_system.a",
+      "sha256": "2a58caf364f9417c0c81ed0509fc21b3db4a23b6bd75940937de8d10dc8d048a"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_rom.a",
+      "sha256": "fd3ad8b4552687a2722288fdf8069e43ab01440196dbf3cd6c77cb994be2fbd6"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libhal.a",
+      "sha256": "ba8f1f141062b0b567029d0bf21ed4981426870f8ae2d33ba1bfd91d32bf5fc7"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libvfs.a",
+      "sha256": "b70865ab418f4f4cc516e234e0011e975164f70b3282df197fd325b061308ed9"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_eth.a",
+      "sha256": "ae4966a227553730bd9ab1bf19bfc5179aa1c13ae09374670c2b831215d9b3d1"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libtcpip_adapter.a",
+      "sha256": "624b198973b01d0df08d758fd1911ab221f006650f40e46c955c8e394fa2c09a"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_netif.a",
+      "sha256": "0d67fa2f45582ae11364fce8237146c9db9ead20cf5bf19cb15cd47d93a9c4de"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_event.a",
+      "sha256": "32b0bdae4f59c6f09fab85c221cd459b4a44567ca4ad753807f9f7172eac70b2"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libwpa_supplicant.a",
+      "sha256": "fdef973bbfa85c926c5a8266c34cfe0f4aab83d6a835522b24356afe31f52b31"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_wifi.a",
+      "sha256": "cb06edb694b149bed9b9691be7942281549868e5e59624036da4ccaeb7d72175"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libconsole.a",
+      "sha256": "e3382f9489c8f926e112edd12e945d50e0b25d3279dbe9dd41cdcd4b9d72868e"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/liblwip.a",
+      "sha256": "8d9f1c6ef5abcf086759e3032938ef8df2c06125c0735242a0a079d277ef593d"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/liblog.a",
+      "sha256": "6ebbc908c98f6dca8a03533e95877d217b21a8a7777bfe0cded98dc228f4a2fc"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libheap.a",
+      "sha256": "8108f23266178230dc27c03ac62b538a990a2a90d638503e3a1f3c482ea41513"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libsoc.a",
+      "sha256": "a484ab659effaaecbd5fe75d20d4ef293e1a54de5034f10add071d597c7fae45"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/dio_qspi/libesp_hw_support.a",
+      "sha256": "b9b412df462a8eed8a4bd5e4ed6bf13c0c0271cec5fed97ff08bf9a0bf922308"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libxtensa.a",
+      "sha256": "42eda0b774a63e71e4b3b4ea983aa2a45374779eae270786272d93cfc30f1293"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_common.a",
+      "sha256": "aa3b7a5f964bc7c7bfae623e64b15b695db268dd704b1fa7f967dad519f67b5f"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_timer.a",
+      "sha256": "b09bd4231f011c0dc6f09900aa05f6df48f237d34b78965c746f777f5e9fc7bc"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/dio_qspi/libfreertos.a",
+      "sha256": "258c4cc7c1d878cfb2a0a5a76344e4b4e8db326da95b4471f99430c8557c82f8"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libnewlib.a",
+      "sha256": "dbac7546c93c387a82f3a83cf6985468ad0c26177c391251bde37dac7725511f"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libcxx.a",
+      "sha256": "295951e87b7152a7364d45f5435ac24408a80dbe32fedf326e97edda8fc60412"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libapp_trace.a",
+      "sha256": "c1e33edb42a33bf9b8951c6de2e47863648c4674748ccf8ec18913b5caf765c9"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libnghttp.a",
+      "sha256": "36d44ae847089dbe4d34c65c03c716339c21a6f4ea1bda92453e4d14abeb6553"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp-tls.a",
+      "sha256": "6d2dd94cc146ab8a1ac69dfbda847ab18d016c02dd68ae705aa9dbf40ed656cb"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libtcp_transport.a",
+      "sha256": "6fa6838f8970314726ae00f3b03502a6a20c0233c0c0a50358585e6d420fe27f"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_http_client.a",
+      "sha256": "c7d745a8e184d49744e691f77e23915b401285f901a9db0f7abfe84867e151e1"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_http_server.a",
+      "sha256": "863d6ce6aaac626c15dfcdac61a3e49edd972c869a67dd87267b26b0827ca1ef"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_https_ota.a",
+      "sha256": "7fe8a6201f48e8b1cc65ce7e619e9bce2b060194169d199ec61640e8a260c9cc"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libsdmmc.a",
+      "sha256": "3d931638849913b5db617128bd8f8c3b48f938bb17e7ddea7802670065111099"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_serial_slave_link.a",
+      "sha256": "17d103316eea8833ee54ed165918a93059b3b846010089a8e1a0dde1d9f221fc"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libulp.a",
+      "sha256": "38dccce6d6002008cc5f7bc40399a470f2f0a9f5a0e8eb9699b5f92e616262f8"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libmbedtls_2.a",
+      "sha256": "9a580d2ff7c885e1bf59479a14422e3d10a485ae9083acb5db943df714c0ac35"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libmbedcrypto.a",
+      "sha256": "abdaf759ee17aa697468427b55a86c6c0082ac4cdeb643a63d8b3ac2df324633"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libmbedx509.a",
+      "sha256": "3d56277224b066118b6c48a973ae18fdf8078448bf54b482ac5557699e52f223"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libcoexist.a",
+      "sha256": "0c61713a461511973e0d4270bcf6c75587fb5da361f0636c8346c960516ef05a"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libcore.a",
+      "sha256": "193092d7be420934e1a865fccfa50f223e6829cd0f47ebbc6b0d4940c7bfb981"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libespnow.a",
+      "sha256": "777d201cccc11571dee48956ed74efe70593d1e6f7024b2c3411f967d82da99c"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libmesh.a",
+      "sha256": "48a17163c2234af955f7d93f21ad219baf11c1353ecb41ca36323db34e3164a6"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libnet80211.a",
+      "sha256": "6aae206c85e9009a24cd1f28ce535e2a2d578d9687fe2dc77d4697d45ebc8d0f"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libpp.a",
+      "sha256": "369fa64aefd5d147062fd11288f3933b192dc5d9adfbefcafdd94ae9ac9de32e"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libsmartconfig.a",
+      "sha256": "abd9da8b00c3440452c0386f3cee1a16886d9ece3bbecc7cf7e8eea2b94a355c"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libwapi.a",
+      "sha256": "a4503f69700c00d17303334ec3ea786dc289f3c3f0bd5af707f4952728e56af7"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/ld/libphy.a",
+      "sha256": "c8f6c6821c7e8e28c97f3a797e322d9987a0f3fd5f5da5e971ab0111ba513160"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/ld/libbtbb.a",
+      "sha256": "9ce018fb5d7753318ccf1e8386ced5d45a0b0d90f07352946a03c8689539073f"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_phy.a",
+      "sha256": "b63a6ce02ad6490c3351964f2d901c2d468f3865a7d64187a287ae66eba7b3e1"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/ld/libphy.a",
+      "sha256": "c8f6c6821c7e8e28c97f3a797e322d9987a0f3fd5f5da5e971ab0111ba513160"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/ld/libbtbb.a",
+      "sha256": "9ce018fb5d7753318ccf1e8386ced5d45a0b0d90f07352946a03c8689539073f"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libesp_phy.a",
+      "sha256": "b63a6ce02ad6490c3351964f2d901c2d468f3865a7d64187a287ae66eba7b3e1"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/ld/libphy.a",
+      "sha256": "c8f6c6821c7e8e28c97f3a797e322d9987a0f3fd5f5da5e971ab0111ba513160"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/ld/libbtbb.a",
+      "sha256": "9ce018fb5d7753318ccf1e8386ced5d45a0b0d90f07352946a03c8689539073f"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libxt_hal.a",
+      "sha256": "4823e6c657199a6726f3163f15e1222edb85a8a33eeaafd2aad0cc06150cc4ec"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libnewlib.a",
+      "sha256": "dbac7546c93c387a82f3a83cf6985468ad0c26177c391251bde37dac7725511f"
+    },
+    {
+      "path": "toolchain/bin/../lib/gcc/xtensa-esp32s3-elf/8.4.0/../../../../xtensa-esp32s3-elf/lib/no-rtti/libstdc++.a",
+      "sha256": "46cbd877255439cee2b048b42b1fda0612e54180d88ede86f489e61a5cec103c"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libpthread.a",
+      "sha256": "c99c47275fdf44c290e154b83b16cc0a62427a82d2875409e0eafe2945088ab1"
+    },
+    {
+      "path": "toolchain/bin/../lib/gcc/xtensa-esp32s3-elf/8.4.0/no-rtti/libgcc.a",
+      "sha256": "c07c00fdc56ce449f8051f3bbaa4e5b870e7dea7bf433b67609e0d06edaa6150"
+    },
+    {
+      "path": "framework/tools/sdk/esp32s3/lib/libcxx.a",
+      "sha256": "295951e87b7152a7364d45f5435ac24408a80dbe32fedf326e97edda8fc60412"
+    },
+    {
+      "path": "toolchain/bin/../lib/gcc/xtensa-esp32s3-elf/8.4.0/../../../../xtensa-esp32s3-elf/lib/no-rtti/libstdc++.a",
+      "sha256": "46cbd877255439cee2b048b42b1fda0612e54180d88ede86f489e61a5cec103c"
+    },
+    {
+      "path": "toolchain/bin/../lib/gcc/xtensa-esp32s3-elf/8.4.0/../../../../xtensa-esp32s3-elf/lib/no-rtti/libm.a",
+      "sha256": "64ced61f0cb9cd94f60f6a2bf307284e6e6a1de0dd99a4e18c579dd645dba178"
+    },
+    {
+      "path": "toolchain/bin/../lib/gcc/xtensa-esp32s3-elf/8.4.0/../../../../xtensa-esp32s3-elf/lib/no-rtti/libc.a",
+      "sha256": "b8b1e4a6c23f42c32bbf48dbc50b35cbd8e7d62afdcbb497096280b2c6826d58"
+    },
+    {
+      "path": "toolchain/bin/../lib/gcc/xtensa-esp32s3-elf/8.4.0/no-rtti/libgcc.a",
+      "sha256": "c07c00fdc56ce449f8051f3bbaa4e5b870e7dea7bf433b67609e0d06edaa6150"
+    },
+    {
+      "path": "toolchain/bin/../lib/gcc/xtensa-esp32s3-elf/8.4.0/../../../../xtensa-esp32s3-elf/lib/no-rtti/libc.a",
+      "sha256": "b8b1e4a6c23f42c32bbf48dbc50b35cbd8e7d62afdcbb497096280b2c6826d58"
+    },
+    {
+      "path": "toolchain/bin/../lib/gcc/xtensa-esp32s3-elf/8.4.0/../../../../xtensa-esp32s3-elf/lib/no-rtti/libnosys.a",
+      "sha256": "983040f83d30918685cc16c5633b856ea91ccf87622f023d9917d56b4dc5cd42"
+    },
+    {
+      "path": "toolchain/bin/../lib/gcc/xtensa-esp32s3-elf/8.4.0/../../../../xtensa-esp32s3-elf/lib/no-rtti/libc.a",
+      "sha256": "b8b1e4a6c23f42c32bbf48dbc50b35cbd8e7d62afdcbb497096280b2c6826d58"
+    },
+    {
+      "path": "toolchain/bin/../lib/gcc/xtensa-esp32s3-elf/8.4.0/no-rtti/libgcc.a",
+      "sha256": "c07c00fdc56ce449f8051f3bbaa4e5b870e7dea7bf433b67609e0d06edaa6150"
+    },
+    {
+      "path": "toolchain/bin/../lib/gcc/xtensa-esp32s3-elf/8.4.0/no-rtti/crtend.o",
+      "sha256": "992cd64b0d14a9d7187b3ddf30538c8b755a816b8409e504c989fca1a768dc6a"
+    },
+    {
+      "path": "toolchain/bin/../lib/gcc/xtensa-esp32s3-elf/8.4.0/no-rtti/crtn.o",
+      "sha256": "e5b1ef65dca3dd208bbd6d00c549f1735ed48e3f35805394aab1e01d54948e10"
+    }
+  ],
+  "firmware": {
+    "CardIRC-ADV-USB.bin": {
+      "bytes": 1324048,
+      "sha256": "21a922ae17864d401bfb5a6f4f69a1ef298dfd768b762b3d9f89946f92745c05"
+    },
+    "application.bin": {
+      "bytes": 1258512,
+      "sha256": "4f1976493a3487f14682cb4ea492dd54a213ae82e299b15d77dd62e92ae60013"
+    },
+    "bootloader.bin": {
+      "bytes": 14032,
+      "sha256": "876f58f4c5e2b2a3eae9e025b29096f034af99f6617edae3676817306d306dcf"
+    },
+    "partitions.bin": {
+      "bytes": 3072,
+      "sha256": "9759bbd384416a5cac09bb47d361d618b55fb6ee352ed154799b13b0b84f0f78"
+    }
+  },
+  "relink_verification": {
+    "before": {
+      "application_object": "abbfd7081f6a0a0b3e29eb8aea99c3c5156e4a4e81b96a427947e8d60c36741e",
+      "firmware": "d742b3b626d08b73a669187dcaf758595f68035f6a0fe966c76da6be7c578c2c"
+    },
+    "after": {
+      "application_object": "abbfd7081f6a0a0b3e29eb8aea99c3c5156e4a4e81b96a427947e8d60c36741e",
+      "firmware": "95bbda01e8764a70469fa4f5b7010e48d688bdd474306ca293de22d96be367f5"
+    },
+    "test": "modified Arduino core; same CardIRC object; restored original source; no relink test images flashed"
+  },
+  "relink_object_sha256": "abbfd7081f6a0a0b3e29eb8aea99c3c5156e4a4e81b96a427947e8d60c36741e"
+}

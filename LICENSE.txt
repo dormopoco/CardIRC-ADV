@@ -1,0 +1,70 @@
+CardIRC ADV — Licenza freeware 1.0
+Copyright (c) 2026 Paolo. Tutti i diritti sul codice originale dell'applicazione
+sono riservati, salvo le autorizzazioni espresse di seguito.
+Data: 29 novembre 2026
+Identificatore: LicenseRef-CardIRC-Freeware-1.0
+
+1. Ambito
+
+Questa licenza riguarda il codice originale di CardIRC ADV, il relativo codice
+oggetto e gli strumenti originali distribuiti con il progetto. I componenti di
+terze parti mantengono integralmente le loro licenze, avvisi e diritti. Questa
+licenza non attribuisce a Paolo diritti sul codice di terzi e non limita i
+diritti concessi dalle rispettive licenze. In caso di conflitto, per tali
+componenti prevalgono le loro licenze. Vedere THIRD_PARTY.md, THIRD_PARTY_NOTICES.txt
+e la cartella licenses inclusi nella distribuzione pubblica.
+
+2. Uso gratuito
+
+E' consentito gratuitamente scaricare, installare, eseguire e conservare copie
+del firmware per uso personale, professionale o commerciale, senza limiti al
+numero di dispositivi compatibili. Non sono richiesti abbonamenti o canoni per
+l'applicazione. Il costo di hardware, connessione e servizi esterni rimane
+indipendente da questa autorizzazione.
+
+3. Ridistribuzione
+
+E' consentito ridistribuire gratuitamente la distribuzione pubblica originale
+e completa, senza modificarla, conservando questa licenza, gli avvisi e i
+materiali di terze parti e di ricollegamento forniti. Non e' consentito
+presentarsi come autore del software o far intendere un'approvazione di Paolo.
+La vendita di copie dell'applicazione o la distribuzione di versioni modificate
+del codice originale di CardIRC ADV richiedono un'autorizzazione separata.
+E' possibile addebitare servizi distinti, come hardware o installazione,
+specificando che il firmware CardIRC ADV originale e' gratuito.
+
+Queste condizioni di ridistribuzione riguardano esclusivamente il contributo
+originale CardIRC ADV. Non si applicano ai componenti di terze parti quando
+distribuiti o modificati secondo le loro licenze.
+
+4. Modifiche per uso proprio e librerie LGPL
+
+E' consentito modificare il firmware per uso proprio ed effettuare reverse
+engineering per il debug di tali modifiche. In particolare, e' consentito
+modificare o sostituire le librerie LGPL, ricompilarle e ricollegarle con gli
+oggetti dell'applicazione forniti, producendo e usando un firmware modificato.
+I diritti sulle librerie, inclusa la loro ridistribuzione, restano quelli delle
+rispettive licenze e non sono subordinati a un'ulteriore autorizzazione.
+
+I sorgenti originali dell'applicazione CardIRC ADV sono mantenuti privati:
+questa licenza non concede il diritto di pubblicarli o ridistribuirli.
+Gli oggetti dell'applicazione e i sorgenti delle librerie forniti per il
+ricollegamento non costituiscono una licenza open source per l'applicazione.
+Restano salvi i diritti inderogabili previsti dalla legge applicabile.
+
+5. Garanzia e responsabilita'
+
+Nei limiti consentiti dalla legge applicabile, il software e' fornito nello
+stato in cui si trova, senza garanzie di funzionamento continuo, compatibilita',
+assenza di errori o idoneita' a uno scopo particolare. Non e' assunto alcun
+obbligo di assistenza o di aggiornamento. Nei medesimi limiti l'autore non
+risponde dei danni derivanti dall'uso o dall'impossibilita' di usare il software.
+Questa clausola non esclude responsabilita' o tutele che non possono essere
+escluse per legge.
+
+6. Diritti riservati
+
+Le autorizzazioni concesse non trasferiscono la titolarita' del codice
+originale o dei segni distintivi di CardIRC ADV. Gli usi non autorizzati da
+questa licenza, da una licenza di terze parti o dalla legge richiedono il
+consenso del rispettivo titolare.

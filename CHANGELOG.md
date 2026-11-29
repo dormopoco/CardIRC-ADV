@@ -1,0 +1,44 @@
+# Modifiche
+
+## 0.2.0 beta 2 — 29 novembre 2026
+
+- Avvio automatico completo Wi-Fi → IRC → canali, attivo anche dopo migrazione dalla beta 1. Fn+0 annulla/scollega; navigare nelle finestre non annulla l’avvio.
+- Modifiche di rete salvate mentre si configura; uscendo dalle impostazioni vengono applicate con riconnessione automatica e avviso esplicito.
+- Opzioni Si/No con Invio, validazione dei campi e protezione delle modifiche non salvate dalle scorciatoie e da G0.
+- Invio nelle finestre apre il privato o entra nel canale; ingresso differito quando IRC sta collegandosi, richieste duplicate evitate e timeout espliciti per JOIN e NAMES.
+- Stati AVVIO/IRC TLS/IRC TCP, attesa ingresso distinta dall’assenza e indicazione corretta per i privati. Errori di rete visibili anche fuori dalla finestra server.
+- Fn+Invio funziona anche con Fn ancora premuto. Frecce e Backspace si ripetono quando tenuti premuti; Invio, Fn+0 e chiusura finestre restano singole azioni. Pagine coerenti in menu e finestre.
+- Cronologia senza perdita della bozza corrente, errori/comandi invalidi senza perdita del testo, cursore/cancellazione UTF-8 e scorrimento limitato alla cronologia reale.
+- Browser aperto prima della connessione: LIST iniziale appena pronto; un filtro senza risultati non provoca download inutili della cache valida.
+- Test estesi alla mappa ufficiale ADV, combinazioni di tasti in tutti i menu, nove scenari di avvio e 5.000 azioni concatenate con errori di salvataggio simulati.
+
+## 0.2.0 beta 1 — 29 novembre 2026
+
+- Ripristino di canali, privati, chiavi e finestra selezionata dopo il riavvio, separato per profilo e associato al server.
+- Chiusura dalla lista con Fn+Backspace, gestione di JOIN tardivi, distinzione tra PART e rientro automatico.
+- Preferenze salvate in un unico record verificato, migrazione da 0.1.x, errori di memoria espliciti e meno scritture ripetute.
+- Download e indicizzazione canali a blocchi, lettura TSV limitata e pagina di otto risultati in cache. Recupero della lista precedente anche in caso di rinomina fallita.
+- PING/PONG e registrazione hanno una coda distinta dalla chat. Nickname alternativi univoci anche con nomi lunghi, limite delle risposte CAP e gestione SASL già autenticato.
+- Meno copie nel confronto nickname/ordinamento utenti; bozze conservate anche quando fallisce un comando inviato.
+- Ridotta la conservazione di password nei log e nella cronologia dei comandi ai servizi noti.
+- Test con sanitizzatori estesi alle preferenze, alle finestre e ai flussi dell’applicazione effettiva; collaudo su Cardputer con server IRC TLS locale.
+
+## 0.1.7
+
+Wi-Fi automatico all’accensione dal profilo salvato; IRC avviato manualmente con Fn+0.
+
+## 0.1.6
+
+Password visibili durante la modifica e mascherate nel riepilogo, su richiesta del proprietario.
+
+## 0.1.4–0.1.5
+
+Scansione Wi-Fi asincrona, selezione rete, ordine per segnale, deduplicazione, salvataggio autenticazione. Collaudo e correzione dell’attesa radio sul dispositivo. Upload factory senza scrivere boot_app0 nella NVS.
+
+## 0.1.1–0.1.3
+
+Orientamento corretto per M5GFX 0.3.0, verifica tastiera ADV e testo principale ingrandito del 50%, con impaginazione adeguata.
+
+## 0.1.0
+
+Prima implementazione di browser canali, ricerca, chat, finestre, utenti, profili, TLS/SASL e installazione USB.
