@@ -1,5 +1,20 @@
 # Modifiche
 
+## 0.2.0 beta 5 — 30 novembre 2026
+
+- Interfaccia in italiano, inglese, francese, tedesco e spagnolo: menu, impostazioni, guida, stati ed errori generati dall’applicazione. Chat e contenuti IRC non vengono tradotti.
+- Selettore con nomi nativi e numeri fissi, conferma con Invio e annullamento con Esc. Accesso globale con Ctrl+Alt+L o G0 premuto due secondi, anche da un campo non salvato.
+- Lingua salvata per dispositivo in un record separato dai profili IRC. Nessun cambio del formato dei profili e nessuna riconnessione per cambiare lingua.
+- Prima installazione senza Wi-Fi: selezione della lingua prima della configurazione. Recupero sempre accessibile, errori di salvataggio espliciti e rilascio di G0 senza apertura accidentale del menu.
+- Catalogo verificabile con cinque traduzioni per messaggio, controllo delle chiavi e dei glifi; test di tutte le transizioni tra lingue e delle vie di recupero.
+
+## 0.2.0 beta 4 — 30 novembre 2026
+
+- Icona batteria e percentuale nella testata, riempimento proporzionale e colore progressivo rosso → giallo → verde; aggiornamento ogni cinque secondi anche a schermo fermo e stato sconosciuto esplicito.
+- Corretto il collegamento tra Unicode e i glifi del font, con aggiunte originali per maiuscole italiane accentate ed euro.
+- Righe, ritagli, avvisi e cursore misurati in caratteri; nessun taglio a metà di una sequenza UTF-8. Accenti decomposti comuni ricomposti per la visualizzazione.
+- Ripiego di sola visualizzazione per testi Latin-1/Windows-1252 di vecchi client; byte originali di protocollo e log conservati.
+
 ## 0.2.0 beta 3 — 29 novembre 2026
 
 - Breve clic a ogni nuova pressione della tastiera, inclusi modificatori, frecce e Invio, in tutte le schermate. Rilascio e ripetizione automatica restano silenziosi.

@@ -2,18 +2,22 @@
 
 Client IRC gratuito per **M5Stack Cardputer ADV (K132-Adv)**. Cerca canali, entra e chatta con la tastiera del dispositivo.
 
-**Versione attuale: 0.2.0 beta 3 · firmware USB · ESP32-S3 / flash 8 MB.**
+**Versione attuale: 0.2.0 beta 5 · firmware USB · ESP32-S3 / flash 8 MB.**
 
 ## Scarica
 
-**[Scarica il pacchetto completo 0.2.0 beta 3](https://github.com/dormopoco/CardIRC-ADV/releases/download/v0.2.0-beta.3/CardIRC-ADV-Pubblico-v0.2.0-beta.3.zip)**
+**[Scarica il pacchetto completo 0.2.0 beta 5](https://github.com/dormopoco/CardIRC-ADV/releases/download/v0.2.0-beta.5/CardIRC-ADV-Pubblico-v0.2.0-beta.5.zip)**
 
-[Pagina della release](https://github.com/dormopoco/CardIRC-ADV/releases/tag/v0.2.0-beta.3) · [SHA-256](https://github.com/dormopoco/CardIRC-ADV/releases/download/v0.2.0-beta.3/CardIRC-ADV-Pubblico-v0.2.0-beta.3.zip.sha256) · [Guida rapida](GUIDA-RAPIDA.md)
+[Pagina della release](https://github.com/dormopoco/CardIRC-ADV/releases/tag/v0.2.0-beta.5) · [SHA-256](https://github.com/dormopoco/CardIRC-ADV/releases/download/v0.2.0-beta.5/CardIRC-ADV-Pubblico-v0.2.0-beta.5.zip.sha256) · [Guida rapida](GUIDA-RAPIDA.md)
 
 L'archivio è di circa 105 MiB: include firmware, istruzioni, licenze e materiale per ricollegare le librerie. L'applicazione da scrivere nella flash è di circa **1,3 MB**. Il pacchetto completo contiene i materiali LGPL insieme al firmware.
 
 ## Cosa puoi fare
 
+- Interfaccia in Italiano, English, Français, Deutsch, Español.
+- Recupero della lingua con G0 per 2 secondi o Ctrl+Alt+L, da ogni schermata.
+- Batteria con icona, percentuale e colore progressivo rosso → giallo → verde.
+- Accenti italiani e simboli comuni leggibili, con righe e cursore UTF-8 corretti.
 - Clic della tastiera, disattivabile e salvato per profilo.
 - Scansione Wi-Fi e selezione della rete senza scrivere il nome a mano.
 - Connessione automatica a Wi-Fi, IRC e canali salvati all'accensione.
@@ -58,9 +62,34 @@ Dagli avvii successivi, accendi e attendi: in alto **AVVIO**, poi **IRC TLS** o 
 
 Le frecce sono Fn+; / Fn+. / Fn+, / Fn+/. Puoi tenerle premute e confermare con Invio anche senza rilasciare Fn. Durante la modifica di un campo salva con Invio o annulla con Esc prima di cambiare schermata.
 
+**Batteria:** icona e percentuale in alto a destra, da rosso (0%) a giallo (50%) a verde (100%), con aggiornamento ogni cinque secondi. La percentuale è una stima di tensione; **?** indica una lettura non disponibile.
+
+**Accenti e simboli:** supportati à è é ì ò ù e le maiuscole italiane, oltre a €, £, ° e altri simboli comuni. Le righe rispettano i confini UTF-8; è previsto un ripiego visivo per messaggi Latin-1/Windows-1252. I simboli mancanti usano **?**; emoji e tutti gli alfabeti Unicode non sono coperti.
+
+## Lingua / Language
+
+Per scegliere la lingua: **Fn+1 → Lingua / Language**, oppure la stessa voce nel menu G0.
+La scelta si salva per tutto il dispositivo e non cambia con il profilo IRC.
+
+**Hai scelto una lingua che non conosci?** Con il firmware già avviato, tieni premuto
+**G0 per 2 secondi** oppure premi **Ctrl+Alt+L**. G0 è il piccolo pulsante sul
+[bordo superiore del Cardputer](https://docs.m5stack.com/en/arduino/m5cardputer/button).
+Il selettore mostra sempre i nomi originali:
+
+**1 Italiano · 2 English · 3 Français · 4 Deutsch · 5 Español**
+
+Premi il numero e poi **Invio** per salvare. **Esc** annulla. Per tornare all’italiano:
+**G0 2s → 1 → Invio**. Anche le modifiche non salvate dei campi restano disponibili.
+Cambiare lingua mantiene la connessione IRC; i messaggi delle chat non vengono tradotti.
+
+**English:** hold G0 2s or Ctrl+Alt+L; choose 1–5, Enter.  
+**Français :** G0 2s ou Ctrl+Alt+L ; choisir 1–5, Enter.  
+**Deutsch:** G0 2s halten oder Ctrl+Alt+L; 1–5 wählen, Enter.  
+**Español:** mantén G0 2s o Ctrl+Alt+L; elige 1–5, Enter.
+
 ## Stato e limiti
 
-È una **beta**, verificata con test automatici di protocollo/cache e **16.641 controlli UI/tastiera**, incluse 5.000 azioni concatenate; avvio, rientro nel canale e clic dei tasti verificati sul Cardputer. Le prove dei tasti usano la mappa ufficiale ADV con adattatori per PC. Restano collaudi prolungati, altri dispositivi e prove pratiche Windows/Linux.
+È una **beta**, verificata con test automatici di protocollo/cache e **16.660 controlli UI/tastiera**, incluse 5.000 azioni concatenate; avvio e rientro nei canali verificati sul Cardputer. Accenti e colori dell’icona verificati su framebuffer reali con livelli di batteria simulati; il firmware normale legge la batteria del dispositivo. Le prove dei tasti usano la mappa ufficiale ADV con adattatori per PC. Aggiunti **39.821 controlli lingua** su 298 messaggi nelle cinque lingue: transizioni, salvataggio, guasti simulati e recupero da tutte le schermate. Il proprietario ha verificato il cambio English → Italiano con G0 sul dispositivo. Restano collaudi prolungati, altri dispositivi e prove pratiche Windows/Linux.
 
 Non include tutte le funzioni di mIRC desktop: mancano mSL, DCC/XDCC, trasferimenti file, più reti simultanee e Unicode/emoji completi. La memoria della chat è limitata; la lista utenti conserva al massimo 1.024 nomi. Una rete può nascondere canali o richiedere account, invito o chiave.
 

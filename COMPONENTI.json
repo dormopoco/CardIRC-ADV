@@ -1,7 +1,7 @@
 {
   "format": "CardIRC component inventory 1",
-  "version": "0.2.0-beta.3",
-  "date": "2026-11-29",
+  "version": "0.2.0-beta.5",
+  "date": "2026-11-30",
   "application": {
     "copyright": "Paolo",
     "license": "LicenseRef-CardIRC-Freeware-1.0",
@@ -296,7 +296,7 @@
     },
     {
       "path": "build/src/main.cpp.o",
-      "sha256": "daf6563a875c6b350bfbc7c513ae29300addf5448174cdc5a727b63d43a9557f"
+      "sha256": "4fe68699e3cc2599b03b8cf2ac9d5096fef1cb90706751ff23da35c2ba34da9a"
     },
     {
       "path": "build/lib509/libSPI.a",
@@ -344,7 +344,7 @@
     },
     {
       "path": "build/libFrameworkArduino.a",
-      "sha256": "8db9d81e38fc7ef3bb0014500a028b3728eb8ff573a7d17c3e598f167906f241"
+      "sha256": "b6253ffc57492861d140dfaa378f91809b8398cf02fe70f74e5b8e11f4651f0e"
     },
     {
       "path": "framework/tools/sdk/esp32s3/lib/libesp_ringbuf.a",
@@ -2353,12 +2353,12 @@
   ],
   "firmware": {
     "CardIRC-ADV-USB.bin": {
-      "bytes": 1324080,
-      "sha256": "c6fcadeae95678e881b5f228ae4f3179fa7681987a8ad51ce1564f9a76929735"
+      "bytes": 1376832,
+      "sha256": "206b4b59f4c1d6000084b89cd71c90ace9824d6a53063b62d7fb90d7ec949a4e"
     },
     "application.bin": {
-      "bytes": 1258544,
-      "sha256": "7c29d31f26348f05c11d2dbac3720dec186d57c53da9eb36e45666e9ddaf3ee4"
+      "bytes": 1311296,
+      "sha256": "802d3855313ae9c1f69e98976472a8be0c5b874c0ec92dc7aba63f840bd7faaa"
     },
     "bootloader.bin": {
       "bytes": 14032,
@@ -2369,7 +2369,7 @@
       "sha256": "9759bbd384416a5cac09bb47d361d618b55fb6ee352ed154799b13b0b84f0f78"
     }
   },
-  "relink_object_sha256": "8d3c5e450c4b46b45a36d409542bfc277a6831fcdb8fd3d24140c06c91432118",
+  "relink_object_sha256": "bbcf7e830719ea11ac6cc74436b844467e7b6d64157594c1d25617a212f2e0a4",
   "previous_beta2_relink_verification": {
     "before": {
       "application_object": "abbfd7081f6a0a0b3e29eb8aea99c3c5156e4a4e81b96a427947e8d60c36741e",
@@ -2382,10 +2382,32 @@
     "test": "modified Arduino core; same CardIRC object; restored original source; no relink test images flashed"
   },
   "relink_verification": {
+    "test": "new beta 5 application object linked with supplied original core and libraries",
+    "status": "PASS",
+    "application_object_sha256": "bbcf7e830719ea11ac6cc74436b844467e7b6d64157594c1d25617a212f2e0a4",
+    "relinked_firmware_sha256": "1108099eb262603ec97a961399d63a9dcb6adce3ee07ea5490653069cade7f44",
+    "hardware_status": "Firmware normale caricato con hash verificato e NVS conservata. Avvio rilevato: Wi-Fi 3, IRC online 1, canali confermati 3, finestre 4, batteria stimata 100%. Nessun messaggio chat inviato dagli strumenti."
+  },
+  "previous_beta3_relink_verification": {
     "test": "new beta 3 application object linked with supplied original core and libraries",
     "status": "PASS",
     "application_object_sha256": "8d3c5e450c4b46b45a36d409542bfc277a6831fcdb8fd3d24140c06c91432118",
     "relinked_firmware_sha256": "6526849ade892b44b99e407b2e0d2052cbabc449400dcda67f6fd52cfa9760e7",
     "hardware_status": "Firmware caricato con verifica hash e senza cancellare la NVS. Avvio reale rilevato: Wi-Fi 3, IRC online 1, canali confermati 1, finestre 2. Il proprietario ha provato i tasti, inclusi Fn e una freccia, e ha confermato che il clic si sente bene. Non \u00e8 una misura acustica strumentale."
+  },
+  "ui_languages": [
+    "it",
+    "en",
+    "fr",
+    "de",
+    "es"
+  ],
+  "ui_catalog_messages": 298,
+  "previous_beta4_relink_verification": {
+    "test": "new beta 4 application object linked with supplied original core and libraries",
+    "status": "PASS",
+    "application_object_sha256": "11a9bfdccb90a193ddf7bc7dae1e79692d86c97e33f2bf665cc9d55c3748e7e9",
+    "relinked_firmware_sha256": "923c64240ded6f24c604b844164e3e2d33b0f98a944d8f9a8f4f40c4c0f3bfdf",
+    "hardware_status": "Firmware normale caricato con hash verificato e NVS conservata. Avvio rilevato: Wi-Fi 3, IRC online 1, canali confermati 3, finestre 4, batteria stimata 100%. Nessun messaggio chat inviato dagli strumenti."
   }
 }

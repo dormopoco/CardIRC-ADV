@@ -41,3 +41,19 @@ un invito o un account. La finestra server in Fn+3 conserva i messaggi tecnici.
 Le finestre si salvano durante l’uso e vengono ripristinate alla riaccensione;
 attendi un secondo dopo una modifica prima di spegnere. Le vecchie
 conversazioni a schermo non vengono recuperate. Dettagli, comandi e limiti nel README.
+
+In alto a destra: batteria con percentuale e riempimento colorato, dal rosso
+(0%) al giallo (50%) al verde (100%). La lettura è stimata; **?** significa
+che non è disponibile. Accenti italiani e simboli comuni sono leggibili nelle chat.
+
+**Lingua / Language:** Italiano, English, Français, Deutsch, Español.
+Per recuperare una lingua sbagliata, tieni **G0 premuto 2 secondi** (pulsante sul bordo superiore) a programma
+avviato oppure premi **Ctrl+Alt+L**. I nomi rimangono sempre originali.
+**1 Italiano · 2 English · 3 Français · 4 Deutsch · 5 Español**, poi **Invio**.
+**Esc** annulla; la scelta si salva e vale per tutti i profili. Nessuna
+riconnessione IRC o cancellazione delle credenziali è necessaria.
+
+**English:** hold G0 2s or Ctrl+Alt+L; choose 1–5, Enter.
+**Français :** G0 2s ou Ctrl+Alt+L ; choisir 1–5, Enter.
+**Deutsch:** G0 2s halten oder Ctrl+Alt+L; 1–5 wählen, Enter.
+**Español:** mantén G0 2s o Ctrl+Alt+L; elige 1–5, Enter.
