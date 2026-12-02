@@ -17,6 +17,8 @@ che IRC è connesso. Per annullare o scollegarti premi **Fn+0** una sola volta.
 | Cambiare server, Wi-Fi o altre opzioni | Fn+1 |
 | Disattivare il clic della tastiera | Fn+1, seleziona Suono tasti, Invio per No |
 | Vedere il menu o la guida | G0 oppure Fn+8 |
+| Spegnere solo il display, restando su IRC | G0 → Spegni display → Invio, oppure Fn+D |
+| Riaccendere il display | Un tasto qualsiasi o G0; poi rilascia prima di scrivere |
 
 Per **cambiare server**, premi Fn+1 e seleziona il campo. Invio lo modifica,
 Invio salva. Puoi modificare anche porta e TLS restando nelle impostazioni.
@@ -57,3 +59,10 @@ riconnessione IRC o cancellazione delle credenziali è necessaria.
 **Français :** G0 2s ou Ctrl+Alt+L ; choisir 1–5, Enter.
 **Deutsch:** G0 2s halten oder Ctrl+Alt+L; 1–5 wählen, Enter.
 **Español:** mantén G0 2s o Ctrl+Alt+L; elige 1–5, Enter.
+
+**Display spento:** Wi-Fi, IRC, messaggi, notifiche sonore, salvataggi e log
+(se abilitati) continuano a funzionare. Anche privati e citazioni lo lasciano
+spento. Solo un tuo tasto o G0 riaccende senza digitare o inviare; rilascia prima
+di scrivere. La tua schermata e le bozze restano disponibili. Per caricare la
+batteria lascia l'interruttore su **ON**. G0 premuto due secondi mantiene il
+recupero della lingua anche a display spento.
