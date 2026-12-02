@@ -1,19 +1,21 @@
+
 # CardIRC ADV
 
 Client IRC gratuito per **M5Stack Cardputer ADV (K132-Adv)**. Cerca canali, entra e chatta con la tastiera del dispositivo.
 
-**Versione attuale: 0.2.0 beta 5 · firmware USB · ESP32-S3 / flash 8 MB.**
+**Versione attuale: 0.2.0 beta 6 · firmware USB · ESP32-S3 / flash 8 MB.**
 
 ## Scarica
 
-**[Scarica il pacchetto completo 0.2.0 beta 5](https://github.com/dormopoco/CardIRC-ADV/releases/download/v0.2.0-beta.5/CardIRC-ADV-Pubblico-v0.2.0-beta.5.zip)**
+**[Scarica il pacchetto completo 0.2.0 beta 6](https://github.com/dormopoco/CardIRC-ADV/releases/download/v0.2.0-beta.6/CardIRC-ADV-Pubblico-v0.2.0-beta.6.zip)**
 
-[Pagina della release](https://github.com/dormopoco/CardIRC-ADV/releases/tag/v0.2.0-beta.5) · [SHA-256](https://github.com/dormopoco/CardIRC-ADV/releases/download/v0.2.0-beta.5/CardIRC-ADV-Pubblico-v0.2.0-beta.5.zip.sha256) · [Guida rapida](GUIDA-RAPIDA.md)
+[Pagina della release](https://github.com/dormopoco/CardIRC-ADV/releases/tag/v0.2.0-beta.6) · [SHA-256](https://github.com/dormopoco/CardIRC-ADV/releases/download/v0.2.0-beta.6/CardIRC-ADV-Pubblico-v0.2.0-beta.6.zip.sha256) · [Guida rapida](GUIDA-RAPIDA.md)
 
 L'archivio è di circa 105 MiB: include firmware, istruzioni, licenze e materiale per ricollegare le librerie. L'applicazione da scrivere nella flash è di circa **1,3 MB**. Il pacchetto completo contiene i materiali LGPL insieme al firmware.
 
 ## Cosa puoi fare
 
+- Display spento con **Fn+D**, mantenendo IRC, messaggi, suoni e salvataggi attivi.
 - Interfaccia in Italiano, English, Français, Deutsch, Español.
 - Recupero della lingua con G0 per 2 secondi o Ctrl+Alt+L, da ogni schermata.
 - Batteria con icona, percentuale e colore progressivo rosso → giallo → verde.
@@ -57,6 +59,7 @@ Dagli avvii successivi, accendi e attendi: in alto **AVVIO**, poi **IRC TLS** o 
 | Fn+5 | Aggiorna la lista visualizzata |
 | Fn+8 / G0 | Guida / menu |
 | Fn+0 | Annulla o scollega; se scollegato, collega |
+| Fn+D | Spegne soltanto il display; un tasto o G0 lo riaccende |
 
 **Suono tasti:** il clic è attivo inizialmente, anche su Fn e frecce. Per spegnerlo: Fn+1 → Suono tasti → Invio per No. Resta separato da Notifiche sonore e non si ripete tenendo premuto un tasto.
 
@@ -65,6 +68,24 @@ Le frecce sono Fn+; / Fn+. / Fn+, / Fn+/. Puoi tenerle premute e confermare con 
 **Batteria:** icona e percentuale in alto a destra, da rosso (0%) a giallo (50%) a verde (100%), con aggiornamento ogni cinque secondi. La percentuale è una stima di tensione; **?** indica una lettura non disponibile.
 
 **Accenti e simboli:** supportati à è é ì ò ù e le maiuscole italiane, oltre a €, £, ° e altri simboli comuni. Le righe rispettano i confini UTF-8; è previsto un ripiego visivo per messaggi Latin-1/Windows-1252. I simboli mancanti usano **?**; emoji e tutti gli alfabeti Unicode non sono coperti.
+
+## Spegnere il display restando collegati
+
+Tieni premuto **Fn** e premi **D**, oppure scegli **Spegni display (Fn+D)** nel
+menu G0. Si spengono retroilluminazione e LCD; **Wi-Fi, IRC, messaggi, notifiche
+sonore, riconnessione, salvataggi e log su SD (se abilitati) continuano**.
+Anche privati e citazioni lasciano lo schermo buio: lo riaccendi soltanto tu.
+
+**Un tasto qualsiasi o un breve tocco di G0 riaccende soltanto il display**,
+senza digitare o inviare nulla. Rilascia tutti i tasti prima di scrivere.
+La schermata, il cursore, le bozze e i campi non salvati rimangono disponibili;
+G0 premuto due secondi conserva il recupero della lingua. Al riavvio il display
+è acceso. Il menu e la guida mostrano la nuova scorciatoia nelle cinque lingue.
+
+Per caricare la batteria, l'interruttore fisico deve restare su **ON**, come
+indica [M5Stack](https://docs.m5stack.com/en/arduino/m5cardputer/battery).
+Lo spegnimento del display non misura né modifica la corrente di carica;
+non è stata misurata una riduzione del tempo di ricarica.
 
 ## Lingua / Language
 
@@ -89,7 +110,7 @@ Cambiare lingua mantiene la connessione IRC; i messaggi delle chat non vengono t
 
 ## Stato e limiti
 
-È una **beta**, verificata con test automatici di protocollo/cache e **16.660 controlli UI/tastiera**, incluse 5.000 azioni concatenate; avvio e rientro nei canali verificati sul Cardputer. Accenti e colori dell’icona verificati su framebuffer reali con livelli di batteria simulati; il firmware normale legge la batteria del dispositivo. Le prove dei tasti usano la mappa ufficiale ADV con adattatori per PC. Aggiunti **39.821 controlli lingua** su 298 messaggi nelle cinque lingue: transizioni, salvataggio, guasti simulati e recupero da tutte le schermate. Il proprietario ha verificato il cambio English → Italiano con G0 sul dispositivo. Restano collaudi prolungati, altri dispositivi e prove pratiche Windows/Linux.
+È una **beta**, verificata con test automatici di protocollo/cache e **16.660 controlli UI/tastiera**, incluse 5.000 azioni concatenate; avvio e rientro nei canali verificati sul Cardputer. Accenti e colori dell’icona verificati su framebuffer reali con livelli di batteria simulati; il firmware normale legge la batteria del dispositivo. Le prove dei tasti usano la mappa ufficiale ADV con adattatori per PC. Aggiunti **41.390 controlli lingua** su 309 messaggi nelle cinque lingue: transizioni, salvataggio, guasti simulati e recupero da tutte le schermate. Il proprietario ha verificato il cambio English → Italiano con G0 sul dispositivo. **14.162 controlli sul riposo del display** verificano Fn+D nelle dieci schermate, tasti mantenuti, ricezione, notifiche sonore, log e protezione delle bozze. Spegnimento completo e primo tasto senza digitazione confermati dal proprietario sul dispositivo; firmware normale caricato con hash verificato e avvio IRC automatico rilevato. Restano collaudi prolungati, altri dispositivi e prove pratiche Windows/Linux.
 
 Non include tutte le funzioni di mIRC desktop: mancano mSL, DCC/XDCC, trasferimenti file, più reti simultanee e Unicode/emoji completi. La memoria della chat è limitata; la lista utenti conserva al massimo 1.024 nomi. Una rete può nascondere canali o richiedere account, invito o chiave.
 
