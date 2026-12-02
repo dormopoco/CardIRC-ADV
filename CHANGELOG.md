@@ -1,4 +1,13 @@
+
 # Modifiche
+
+## 0.2.0 beta 6 — 2 dicembre 2026
+
+- Voce Spegni display nel menu G0 e scorciatoia globale Fn+D: retroilluminazione e LCD in riposo, Wi-Fi/IRC e ricezione sempre attivi. Nessun avvio automatico a schermo spento.
+- Qualsiasi tasto o G0 riaccende soltanto il display; la combinazione completa e le ripetizioni vengono assorbite fino al rilascio, evitando invii, cancellazioni o disconnessioni involontarie. Bozze, cursore e campi non salvati conservati; recupero lingua G0 per due secondi sempre disponibile.
+- Lo schermo resta spento anche per privati e citazioni: soltanto un tasto o G0 lo riaccende. Messaggi, suoni, notifiche, riconnessione, salvataggi e log continuano secondo le impostazioni esistenti.
+- Citazioni riconosciute sul nickname completo e sulla mappatura IRC del server, evitando falsi avvisi per nomi contenuti in altre parole o nickname.
+- Attesa del controller LCD gestita senza bloccare il ciclo della rete; nessun invio di framebuffer durante il riposo. Etichette e guida aggiornate nelle cinque lingue.
 
 ## 0.2.0 beta 5 — 30 novembre 2026
 
