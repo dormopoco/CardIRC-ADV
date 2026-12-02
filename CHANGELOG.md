@@ -1,4 +1,3 @@
-
 # Modifiche
 
 ## 0.2.0 beta 6 — 2 dicembre 2026

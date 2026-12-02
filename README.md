@@ -1,4 +1,3 @@
-
 # CardIRC ADV
 
 Client IRC gratuito per **M5Stack Cardputer ADV (K132-Adv)**. Cerca canali, entra e chatta con la tastiera del dispositivo.
