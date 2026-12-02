@@ -1,7 +1,8 @@
+
 {
   "format": "CardIRC component inventory 1",
-  "version": "0.2.0-beta.5",
-  "date": "2026-11-30",
+  "version": "0.2.0-beta.6",
+  "date": "2026-12-02",
   "application": {
     "copyright": "Paolo",
     "license": "LicenseRef-CardIRC-Freeware-1.0",
@@ -296,7 +297,7 @@
     },
     {
       "path": "build/src/main.cpp.o",
-      "sha256": "4fe68699e3cc2599b03b8cf2ac9d5096fef1cb90706751ff23da35c2ba34da9a"
+      "sha256": "bb8e70b3f173dbf47d9581db7ead4db42d72f7498a1c4653fc695d380c946712"
     },
     {
       "path": "build/lib509/libSPI.a",
@@ -2353,12 +2354,12 @@
   ],
   "firmware": {
     "CardIRC-ADV-USB.bin": {
-      "bytes": 1376832,
-      "sha256": "206b4b59f4c1d6000084b89cd71c90ace9824d6a53063b62d7fb90d7ec949a4e"
+      "bytes": 1379552,
+      "sha256": "5e604e9d3139ae5165c518a96792aa35e20e579916d71ed72c72627b056166f9"
     },
     "application.bin": {
-      "bytes": 1311296,
-      "sha256": "802d3855313ae9c1f69e98976472a8be0c5b874c0ec92dc7aba63f840bd7faaa"
+      "bytes": 1314016,
+      "sha256": "094dd44a3350402d9bdb9ac3b3d58d120e2fcc1ba70f92daaad046ec6020a01c"
     },
     "bootloader.bin": {
       "bytes": 14032,
@@ -2369,7 +2370,7 @@
       "sha256": "9759bbd384416a5cac09bb47d361d618b55fb6ee352ed154799b13b0b84f0f78"
     }
   },
-  "relink_object_sha256": "bbcf7e830719ea11ac6cc74436b844467e7b6d64157594c1d25617a212f2e0a4",
+  "relink_object_sha256": "2cce1bf8bbbb4ed16024d007ff1ad688b40d07a531bd0a5d39d7c9d29e634e71",
   "previous_beta2_relink_verification": {
     "before": {
       "application_object": "abbfd7081f6a0a0b3e29eb8aea99c3c5156e4a4e81b96a427947e8d60c36741e",
@@ -2382,11 +2383,11 @@
     "test": "modified Arduino core; same CardIRC object; restored original source; no relink test images flashed"
   },
   "relink_verification": {
-    "test": "new beta 5 application object linked with supplied original core and libraries",
+    "test": "new beta 6 application object linked with supplied original core and libraries",
     "status": "PASS",
-    "application_object_sha256": "bbcf7e830719ea11ac6cc74436b844467e7b6d64157594c1d25617a212f2e0a4",
-    "relinked_firmware_sha256": "1108099eb262603ec97a961399d63a9dcb6adce3ee07ea5490653069cade7f44",
-    "hardware_status": "Firmware normale caricato con hash verificato e NVS conservata. Avvio rilevato: Wi-Fi 3, IRC online 1, canali confermati 3, finestre 4, batteria stimata 100%. Nessun messaggio chat inviato dagli strumenti."
+    "application_object_sha256": "2cce1bf8bbbb4ed16024d007ff1ad688b40d07a531bd0a5d39d7c9d29e634e71",
+    "relinked_firmware_sha256": "97cb1448f06ca30cb752ec076d196a1f02063838b989b9eba38b9f42c3e4b94c",
+    "hardware_status": "Firmware finale normale caricato con hash verificato, preferenze conservate. Avvio: Wi-Fi 3, IRC online 1, canali confermati 1, finestre 2. Nessun messaggio chat inviato dagli strumenti a reti pubbliche."
   },
   "previous_beta3_relink_verification": {
     "test": "new beta 3 application object linked with supplied original core and libraries",
@@ -2402,12 +2403,25 @@
     "de",
     "es"
   ],
-  "ui_catalog_messages": 298,
+  "ui_catalog_messages": 309,
   "previous_beta4_relink_verification": {
     "test": "new beta 4 application object linked with supplied original core and libraries",
     "status": "PASS",
     "application_object_sha256": "11a9bfdccb90a193ddf7bc7dae1e79692d86c97e33f2bf665cc9d55c3748e7e9",
     "relinked_firmware_sha256": "923c64240ded6f24c604b844164e3e2d33b0f98a944d8f9a8f4f40c4c0f3bfdf",
+    "hardware_status": "Firmware normale caricato con hash verificato e NVS conservata. Avvio rilevato: Wi-Fi 3, IRC online 1, canali confermati 3, finestre 4, batteria stimata 100%. Nessun messaggio chat inviato dagli strumenti."
+  },
+  "display_sleep": {
+    "manual": true,
+    "network_and_audio_continue": true,
+    "incoming_messages_wake_display": false,
+    "shortcut": "Fn+D"
+  },
+  "previous_beta5_relink_verification": {
+    "test": "new beta 5 application object linked with supplied original core and libraries",
+    "status": "PASS",
+    "application_object_sha256": "bbcf7e830719ea11ac6cc74436b844467e7b6d64157594c1d25617a212f2e0a4",
+    "relinked_firmware_sha256": "1108099eb262603ec97a961399d63a9dcb6adce3ee07ea5490653069cade7f44",
     "hardware_status": "Firmware normale caricato con hash verificato e NVS conservata. Avvio rilevato: Wi-Fi 3, IRC online 1, canali confermati 3, finestre 4, batteria stimata 100%. Nessun messaggio chat inviato dagli strumenti."
   }
 }
