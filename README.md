@@ -2,13 +2,13 @@
 
 Client IRC gratuito per **M5Stack Cardputer ADV (K132-Adv)**. Cerca canali, entra e chatta con la tastiera del dispositivo.
 
-**Versione attuale: 0.2.0 beta 6 · firmware USB · ESP32-S3 / flash 8 MB.**
+**Versione attuale: 1.0.0 stabile · firmware USB · ESP32-S3 / flash 8 MB.**
 
 ## Scarica
 
-**[Scarica il pacchetto completo 0.2.0 beta 6](https://github.com/dormopoco/CardIRC-ADV/releases/download/v0.2.0-beta.6/CardIRC-ADV-Pubblico-v0.2.0-beta.6.zip)**
+**[Scarica il pacchetto completo 1.0.0 stabile](https://github.com/dormopoco/CardIRC-ADV/releases/download/v1.0.0/CardIRC-ADV-Pubblico-v1.0.0.zip)**
 
-[Pagina della release](https://github.com/dormopoco/CardIRC-ADV/releases/tag/v0.2.0-beta.6) · [SHA-256](https://github.com/dormopoco/CardIRC-ADV/releases/download/v0.2.0-beta.6/CardIRC-ADV-Pubblico-v0.2.0-beta.6.zip.sha256) · [Guida rapida](GUIDA-RAPIDA.md)
+[Pagina della release](https://github.com/dormopoco/CardIRC-ADV/releases/tag/v1.0.0) · [SHA-256](https://github.com/dormopoco/CardIRC-ADV/releases/download/v1.0.0/CardIRC-ADV-Pubblico-v1.0.0.zip.sha256) · [Guida rapida](GUIDA-RAPIDA.md)
 
 L'archivio è di circa 105 MiB: include firmware, istruzioni, licenze e materiale per ricollegare le librerie. L'applicazione da scrivere nella flash è di circa **1,3 MB**. Il pacchetto completo contiene i materiali LGPL insieme al firmware.
 
@@ -109,7 +109,7 @@ Cambiare lingua mantiene la connessione IRC; i messaggi delle chat non vengono t
 
 ## Stato e limiti
 
-È una **beta**, verificata con test automatici di protocollo/cache e **16.660 controlli UI/tastiera**, incluse 5.000 azioni concatenate; avvio e rientro nei canali verificati sul Cardputer. Accenti e colori dell’icona verificati su framebuffer reali con livelli di batteria simulati; il firmware normale legge la batteria del dispositivo. Le prove dei tasti usano la mappa ufficiale ADV con adattatori per PC. Aggiunti **41.390 controlli lingua** su 309 messaggi nelle cinque lingue: transizioni, salvataggio, guasti simulati e recupero da tutte le schermate. Il proprietario ha verificato il cambio English → Italiano con G0 sul dispositivo. **14.162 controlli sul riposo del display** verificano Fn+D nelle dieci schermate, tasti mantenuti, ricezione, notifiche sonore, log e protezione delle bozze. Spegnimento completo e primo tasto senza digitazione confermati dal proprietario sul dispositivo; firmware normale caricato con hash verificato e avvio IRC automatico rilevato. Restano collaudi prolungati, altri dispositivi e prove pratiche Windows/Linux.
+**Prima versione stabile**, con funzionalità della beta 6 confermate e versione aggiornata sul display. Suite automatiche complete, TLS/SASL e liste grandi sul dispositivo, 1.000 messaggi a display spento, interruzioni Wi-Fi/IRC e 64 riconnessioni aggiuntive con memoria stabilizzata. Il proprietario riferisce almeno 8 ore di uso continuativo senza blocchi o riavvii sulla beta 6. Installazione della 1.0.0 tramite M5Burner e rilettura del firmware verificate; impostazioni ripristinate e riconnessione ai canali confermata. [Rapporto e limiti del collaudo](VERIFICA.md). Verificati un Cardputer ADV e macOS; altre unità e strumenti Windows/Linux non sono ancora collaudati.
 
 Non include tutte le funzioni di mIRC desktop: mancano mSL, DCC/XDCC, trasferimenti file, più reti simultanee e Unicode/emoji completi. La memoria della chat è limitata; la lista utenti conserva al massimo 1.024 nomi. Una rete può nascondere canali o richiedere account, invito o chiave.
 

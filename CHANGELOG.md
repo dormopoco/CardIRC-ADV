@@ -1,5 +1,19 @@
 # Modifiche
 
+## 1.0.0 — 5 dicembre 2026
+
+Prima versione stabile per Cardputer ADV K132-Adv, ESP32-S3 / 8 MB.
+Mantiene le funzionalità della beta 6, senza nuove funzioni durante il collaudo:
+lista e ricerca canali, chat e privati, finestre salvate, connessione automatica,
+cinque lingue con recupero, batteria e riposo del display tramite Fn+D.
+Numero di versione centralizzato e aggiornato sul display e nella diagnostica.
+
+Il rapporto VERIFICA.md distingue test automatici, prove sul dispositivo e
+conferma del proprietario di almeno 8 ore continuative senza blocchi o riavvii.
+L'immagine unificata reimposta le preferenze; tools/flash.py con immagini
+separate conserva le impostazioni. Restano i limiti funzionali dichiarati.
+
+
 ## 0.2.0 beta 6 — 2 dicembre 2026
 
 - Voce Spegni display nel menu G0 e scorciatoia globale Fn+D: retroilluminazione e LCD in riposo, Wi-Fi/IRC e ricezione sempre attivi. Nessun avvio automatico a schermo spento.
